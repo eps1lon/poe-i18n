@@ -1,4 +1,4 @@
-import { Formatter } from '../types/StatDescription';
+import { Formatter } from '../types/LocaleData';
 import { StatValue } from '../types/StatValue';
 import formatFactory from './formatters';
 

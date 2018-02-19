@@ -4,9 +4,9 @@ import {
   Description,
   Descriptions,
   StatLocaleData,
-  StatLocaleDatas,
   Translation
-} from '../types/StatDescription';
+} from '../types/LocaleData';
+import { StatLocaleDatas } from '../types/StatDescription';
 
 // arg types
 export type Stat = {

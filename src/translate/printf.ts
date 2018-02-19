@@ -1,5 +1,5 @@
 import { formatValues } from '../localize/formatValues';
-import { Formatter } from '../types/StatDescription';
+import { Formatter } from '../types/LocaleData';
 
 export type Params = Array<number | [number, number]>;
 type PreparedParams = Array<number | string>;
