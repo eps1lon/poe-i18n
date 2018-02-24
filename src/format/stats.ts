@@ -59,7 +59,10 @@ const formatStats = (
   while (description_file !== undefined) {
     const data: Descriptions = description_file.data;
 
+    // first try if the stat_id is a key of the data
     lines.push(...formatWithFinder(untranslated, ({ id }) => data[id]));
+    // but it can also be an alias so look if the stat_id is in any stats
+    // property of the descriptions
     lines.push(
       ...formatWithFinder(untranslated, ({ id }) => findDescription(id, data))
     );
