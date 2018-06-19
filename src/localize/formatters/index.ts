@@ -146,6 +146,12 @@ export const formatters: { [key: string]: Formatter } = {
     inverse: () => Number.NaN,
     regexp: '#',
     negates: false
+  },
+  fraction_to_percent_2p: {
+    format: n => (n * 100).toFixed(2),
+    inverse: s => +s / 100,
+    regexp: `${NUMBER}\\.?\\d{2}`,
+    negates: false
   }
 };
 

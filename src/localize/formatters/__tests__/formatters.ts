@@ -47,6 +47,10 @@ it('should match all the formats', () => {
 
   expect(factory('mod_value_to_item_class')(500)).toBe('Amulets');
   expect(factory('mod_value_to_item_class')(1)).toBe('Rings');
+
+  expect(factory('fraction_to_percent_2p')(1)).toBe('100.00');
+  expect(factory('fraction_to_percent_2p')(0.5345)).toBe('53.45');
+  expect(factory('fraction_to_percent_2p')(0.01234)).toBe('1.23');
 });
 
 describe('regxp', () => {
