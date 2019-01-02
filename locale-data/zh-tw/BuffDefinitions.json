@@ -13,14 +13,12 @@
   "experience": { "name": "經驗增加", "description": "30 秒內增加經驗值。" },
   "flask_effect_mana": {
     "name": "魔力回復",
-    "description":
-      "持續消耗生命、增加生命偷取、生命過低時增加攻擊速度、每擊殺一個敵人獲得一個狂怒能量球。"
+    "description": "持續消耗生命、增加生命偷取、生命過低時增加攻擊速度、每擊殺一個敵人獲得一個狂怒能量球。"
   },
   "poison": { "name": "中毒", "description": "你受到混沌傷害。" },
   "blood_rage": {
     "name": "鮮血狂怒",
-    "description":
-      "受到根據生命和能量護盾的持續物理傷害、增加生命偷取和攻擊速度、每擊殺一個敵人獲得一個狂怒能量球。"
+    "description": "受到根據生命和能量護盾的持續物理傷害、增加生命偷取和攻擊速度、每擊殺一個敵人獲得一個狂怒能量球。"
   },
   "righteous_fire": {
     "name": "正義之火",
@@ -183,8 +181,7 @@
   },
   "phase_run": {
     "name": "暗影迷蹤",
-    "description":
-      "你變得迅速而且難以捉摸。如果藉由攻擊來結束這個增益效果，該攻擊會有額外傷害。"
+    "description": "你變得迅速而且難以捉摸。如果藉由攻擊來結束這個增益效果，該攻擊會有額外傷害。"
   },
   "monster_magic_effect_buff": { "name": "", "description": "" },
   "monster_rare_effect_buff": { "name": "", "description": "" },
@@ -211,13 +208,11 @@
   },
   "curse_warlords_mark": {
     "name": "督軍印記",
-    "description":
-      "你被詛咒了，將會更容易且暈眩更久，敵人擊中你時獲得生命與魔力吸取，並在被殺死時有機會提供敵人耐力球。"
+    "description": "你被詛咒了，將會更容易且暈眩更久，敵人擊中你時獲得生命與魔力吸取，並在被殺死時有機會提供敵人耐力球。"
   },
   "curse_punishment": {
     "name": "懲戒",
-    "description":
-      "你被詛咒了，你造成物理攻擊的同時也會受到一定比例的物理傷害。"
+    "description": "你被詛咒了，你造成物理攻擊的同時也會受到一定比例的物理傷害。"
   },
   "curse_enfeeble": {
     "name": "衰弱",
@@ -225,28 +220,23 @@
   },
   "curse_assassins_mark": {
     "name": "刺客印記",
-    "description":
-      "你被詛咒了，將會更容易被暴擊、受到更多暴擊傷害、被殺死時為敵人回復生命與魔力並有機會提供其暴擊球。"
+    "description": "你被詛咒了，將會更容易被暴擊、受到更多暴擊傷害、被殺死時為敵人回復生命與魔力並有機會提供其暴擊球。"
   },
   "curse_projectile_weakness": {
     "name": "投射物要害",
-    "description":
-      "你被詛咒了，你受到更多的投射物傷害，且更容易被擊退或投射物穿透。"
+    "description": "你被詛咒了，你受到更多的投射物傷害，且更容易被擊退或投射物穿透。"
   },
   "curse_vulnerability": {
     "name": "脆弱",
-    "description":
-      "你被詛咒了，你將增加承受物理傷害，且攻擊有機率造成你癱瘓或流血。"
+    "description": "你被詛咒了，你將增加承受物理傷害，且攻擊有機率造成你癱瘓或流血。"
   },
   "curse_poachers_mark": {
     "name": "盜獵者印記",
-    "description":
-      "你被詛咒了，你閃避值降低，敵人擊中你時獲得生命與魔力，被殺死時為敵人回復額外藥劑充能並有機會提供狂怒球。"
+    "description": "你被詛咒了，你閃避值降低，敵人擊中你時獲得生命與魔力，被殺死時為敵人回復額外藥劑充能並有機會提供狂怒球。"
   },
   "curse_newpunishment": {
     "name": "新懲戒",
-    "description":
-      "你被詛咒了，你的近戰攻擊給予敵人一個增益效果，使它們造成更多近戰傷害和攻擊速度。"
+    "description": "你被詛咒了，你的近戰攻擊給予敵人一個增益效果，使它們造成更多近戰傷害和攻擊速度。"
   },
   "CarlsTestCheat": { "name": "平衡", "description": "測試" },
   "monster_aura_physical_thorns": {
@@ -385,8 +375,7 @@
   },
   "flask_utility_phase": {
     "name": "石英藥劑",
-    "description":
-      "你獲得迷蹤狀態和額外法術、攻擊躲避機率，你的移動不會被敵人阻擋"
+    "description": "你獲得迷蹤狀態和額外法術、攻擊躲避機率，你的移動不會被敵人阻擋"
   },
   "flask_utility_evasion": {
     "name": "翠玉藥劑",
@@ -433,8 +422,7 @@
   "block_test": { "name": "格擋測試", "description": "我要擋十個！" },
   "bleeding": {
     "name": "放血",
-    "description":
-      "你正在流血，使你受到持續性的物理傷害。移動時將會受到額外的傷害。"
+    "description": "你正在流血，使你受到持續性的物理傷害。移動時將會受到額外的傷害。"
   },
   "bleeding_moving": { "name": "", "description": "" },
   "player_aura_armour": { "name": "堅定光環", "description": "獲得額外護甲" },
@@ -481,8 +469,7 @@
   },
   "power_shot_hit": {
     "name": "被力量抽取擊中",
-    "description":
-      "如果你在被力量抽取擊中的情況下死亡，你將會產生一個暴擊能量球"
+    "description": "如果你在被力量抽取擊中的情況下死亡，你將會產生一個暴擊能量球"
   },
   "player_aura_mana_regen": {
     "name": "清晰光環",
@@ -637,8 +624,7 @@
   "flask_immune_to_damage": { "name": "免疫", "description": "你對傷害免疫" },
   "unique_flask_divination_distillate": {
     "name": "淬鍊占卜",
-    "description":
-      "獲得額外物品數量與稀有度增幅，並最大化所有抗性數值及視野範圍。"
+    "description": "獲得額外物品數量與稀有度增幅，並最大化所有抗性數值及視野範圍。"
   },
   "onslaught": {
     "name": "猛攻狀態",
@@ -717,8 +703,7 @@
   },
   "unique_flask_tears_of_the_dybbuk_prince": {
     "name": "戴伯王子之淚",
-    "description":
-      "對惡魔生物造成額外的傷害，同時惡魔生物對你造成的傷害將會減少。"
+    "description": "對惡魔生物造成額外的傷害，同時惡魔生物對你造成的傷害將會減少。"
   },
   "movement_speed_buff": {
     "name": "跑的快！",
@@ -738,8 +723,7 @@
   },
   "corrupted_blood_rain": {
     "name": "腐化之血雨",
-    "description":
-      "腐化之血雨讓你流血並同時受到物理持續傷害 － 快逃到安全的區域！"
+    "description": "腐化之血雨讓你流血並同時受到物理持續傷害 － 快逃到安全的區域！"
   },
   "shrine_acceleration": {
     "name": "迅速神殿",
@@ -803,8 +787,7 @@
   "tower_demon_explode": { "name": "", "description": "" },
   "unique_flask_blood_of_the_karui": {
     "name": "卡魯族之血",
-    "description":
-      "在藥劑效果時間內你將無法回復生命，但效果結束後將會回滿生命。"
+    "description": "在藥劑效果時間內你將無法回復生命，但效果結束後將會回滿生命。"
   },
   "unique_flask_laviangas_cup": {
     "name": "拉維安加的聖杯",
@@ -839,8 +822,7 @@
   "soul_eater_aura": { "name": "靈魂吞食", "description": "靈魂吞食" },
   "soul_eater": {
     "name": "靈魂吞食",
-    "description":
-      "你獲得額外攻擊、施放速度，體型獲得強化，並且減少受到的物理、元素傷害。"
+    "description": "你獲得額外攻擊、施放速度，體型獲得強化，並且減少受到的物理、元素傷害。"
   },
   "frostwall_epk": { "name": "", "description": "" },
   "nemesis_stealth_mode": { "name": "", "description": "" },
@@ -981,8 +963,7 @@
   "heal": { "name": "", "description": "" },
   "herald_of_ash": {
     "name": "灰燼之捷",
-    "description":
-      "你造成額外火焰傷害，並在殺死敵人時將溢出的傷害以點燃的方式擴散給附近的敵人"
+    "description": "你造成額外火焰傷害，並在殺死敵人時將溢出的傷害以點燃的方式擴散給附近的敵人"
   },
   "herald_of_ice": {
     "name": "寒冰之捷",
@@ -990,8 +971,7 @@
   },
   "herald_of_thunder": {
     "name": "閃電之捷",
-    "description":
-      "你造成額外閃電傷害，並在殺死感電狀態的敵人時會呼喚一道雷霆降臨。"
+    "description": "你造成額外閃電傷害，並在殺死感電狀態的敵人時會呼喚一道雷霆降臨。"
   },
   "herald_of_thunder_active": { "name": "", "description": "" },
   "cannot_be_damaged": { "name": "傷害免疫", "description": "免疫所有傷害" },
@@ -1084,8 +1064,7 @@
   },
   "unique_flask_taste_of_hate": {
     "name": "酷寒憎恨",
-    "description":
-      "造成額外冰冷傷害，同時自身受到依據物理傷害比例的冰冷傷害。有機率不被冰凍及冰緩"
+    "description": "造成額外冰冷傷害，同時自身受到依據物理傷害比例的冰冷傷害。有機率不被冰凍及冰緩"
   },
   "torment_embezzler": {
     "name": "凝滯之息",
@@ -1177,8 +1156,7 @@
   "totem_placement_buff": { "name": "", "description": "" },
   "new_arctic_armour": {
     "name": "極地裝甲",
-    "description":
-      "擊中敵人時造成冰緩。移動時造成冰結地面。當靜止不動時減少受到的物理及火焰傷害。"
+    "description": "擊中敵人時造成冰緩。移動時造成冰結地面。當靜止不動時減少受到的物理及火焰傷害。"
   },
   "new_arctic_armour_stationary": { "name": "", "description": "" },
   "unique_flask_lions_roar": {
@@ -1194,8 +1172,7 @@
   "unique_flask_es_regen": { "name": "閃耀精華", "description": "" },
   "blood_rage_xandro": {
     "name": "鮮血狂怒",
-    "description":
-      "持續消耗生命、生命偷取、增加攻擊速度。每擊殺一個敵人獲得一個狂怒能量球。"
+    "description": "持續消耗生命、生命偷取、增加攻擊速度。每擊殺一個敵人獲得一個狂怒能量球。"
   },
   "malachai_invulnerable": { "name": "傷害免疫", "description": "" },
   "piety_ally_beam": {
@@ -1219,18 +1196,15 @@
   "divine_storm": { "name": "神聖風暴", "description": "你不會受到任何傷害。" },
   "rarity_storm": {
     "name": "閃亮風暴",
-    "description":
-      "物品稀有度及數量提升。受此增益效果的怪物所掉落物品的稀有度與數量提升。"
+    "description": "物品稀有度及數量提升。受此增益效果的怪物所掉落物品的稀有度與數量提升。"
   },
   "uber_rarity_storm": {
     "name": "輻射風暴",
-    "description":
-      "物品稀有度及數量提升。受此增益效果的怪物所掉落物品的稀有度與數量提升。"
+    "description": "物品稀有度及數量提升。受此增益效果的怪物所掉落物品的稀有度與數量提升。"
   },
   "massive_storm": {
     "name": "巨化風暴",
-    "description":
-      "你的體型、生命與傷害都獲得了強化。受此增益效果怪物所掉落物品的稀有度與數量提升，被擊殺時給予額外經驗值。"
+    "description": "你的體型、生命與傷害都獲得了強化。受此增益效果怪物所掉落物品的稀有度與數量提升，被擊殺時給予額外經驗值。"
   },
   "tiny_storm": {
     "name": "縮小風暴",
@@ -1238,18 +1212,15 @@
   },
   "fire_damage_storm": {
     "name": "滾溢風暴",
-    "description":
-      "你部分的物理傷害轉換為火焰傷害，你的攻擊必定點燃敵人，並使你的火焰傷害增加。"
+    "description": "你部分的物理傷害轉換為火焰傷害，你的攻擊必定點燃敵人，並使你的火焰傷害增加。"
   },
   "cold_damage_storm": {
     "name": "顫抖風暴",
-    "description":
-      "你部分的物理傷害轉換為冰冷傷害，你的攻擊必定冰凍敵人，並使你的冰冷傷害增加。"
+    "description": "你部分的物理傷害轉換為冰冷傷害，你的攻擊必定冰凍敵人，並使你的冰冷傷害增加。"
   },
   "lightning_damage_storm": {
     "name": "激昂風暴",
-    "description":
-      "你部分的物理傷害轉換為閃電傷害，你的攻擊必定感電敵人，並使你的閃電傷害增加。"
+    "description": "你部分的物理傷害轉換為閃電傷害，你的攻擊必定感電敵人，並使你的閃電傷害增加。"
   },
   "smoke_trail_storm": {
     "name": "環繞風暴",
@@ -1273,13 +1244,11 @@
   },
   "phasing_storm": {
     "name": "虛無風暴",
-    "description":
-      "你處於迷蹤狀態，移動將不再會被敵人所阻礙。你有機率躲避敵人的攻擊和法術。"
+    "description": "你處於迷蹤狀態，移動將不再會被敵人所阻礙。你有機率躲避敵人的攻擊和法術。"
   },
   "corrupted_drops_storm": {
     "name": "腐化風暴",
-    "description":
-      "你找到的物品皆為已汙染。身上有此增益效果的敵人掉落已汙染物品。"
+    "description": "你找到的物品皆為已汙染。身上有此增益效果的敵人掉落已汙染物品。"
   },
   "drop_as_sell_price_storm": {
     "name": "轉化風暴",
@@ -1295,13 +1264,11 @@
   },
   "arcane_storm": {
     "name": "秘能風暴",
-    "description":
-      "你獲得額外的元素傷害和施放速度。每次施放將在 1 秒內回復 10 生命值。"
+    "description": "你獲得額外的元素傷害和施放速度。每次施放將在 1 秒內回復 10 生命值。"
   },
   "status_immunity_storm": {
     "name": "抗性風暴",
-    "description":
-      "你無法被冰緩、冰凍、點燃、或感電。你獲得額外的元素抗性以及最大元素抗性。"
+    "description": "你無法被冰緩、冰凍、點燃、或感電。你獲得額外的元素抗性以及最大元素抗性。"
   },
   "ground_spore_damage": { "name": "瑪拉凱孢子", "description": "" },
   "flask_bonus_item_rarity": { "name": "增加物品稀有度", "description": "" },
@@ -1312,8 +1279,7 @@
   },
   "new_phase_run": {
     "name": "暗影迷蹤",
-    "description":
-      "你處於迷蹤狀態，你能穿過敵人，增加移動速度，較不容易被怪物看見，並且造成更多近戰傷害。"
+    "description": "你處於迷蹤狀態，你能穿過敵人，增加移動速度，較不容易被怪物看見，並且造成更多近戰傷害。"
   },
   "new_phase_run_damage": {
     "name": "暗影迷蹤傷害",
@@ -1454,8 +1420,7 @@
   "offering_of_judgement_counter": { "name": "", "description": "" },
   "her_blessing": {
     "name": "女神的祝福",
-    "description":
-      "你得到女神的祝福，每秒鐘受到等同你 33% 最大生命以及最大能量護盾的火焰傷害。"
+    "description": "你得到女神的祝福，每秒鐘受到等同你 33% 最大生命以及最大能量護盾的火焰傷害。"
   },
   "maim": { "name": "癱瘓", "description": "你被癱瘓而移動速度降低。" },
   "lightning_flask": {
@@ -1860,13 +1825,11 @@
   "izaro_super_charge": { "name": "超級狂怒球", "description": "" },
   "offering_spirit": {
     "name": "靈魂奉獻",
-    "description":
-      "你得到額外的能量護盾，元素抗性並且額外造成等同物理傷害的混沌傷害。"
+    "description": "你得到額外的能量護盾，元素抗性並且額外造成等同物理傷害的混沌傷害。"
   },
   "totem_aura_chieftain": {
     "name": "酋長圖騰光環",
-    "description":
-      "你在酋長的圖騰周圍被降低了傷害，並且增加承受的物理和火焰傷害。"
+    "description": "你在酋長的圖騰周圍被降低了傷害，並且增加承受的物理和火焰傷害。"
   },
   "guardian_share_charges_with_party_members_in_aura": {
     "name": "昇華效果 (隱形)",
@@ -2117,8 +2080,7 @@
   "aura_movement_speed_for_spiders": { "name": "", "description": "" },
   "covered_in_spiders": {
     "name": "蜘蛛纏身",
-    "description":
-      "你被蜘蛛覆蓋！燒掉它們！你移動的更快，但攻擊與施放速度降低，並造成較少傷害。"
+    "description": "你被蜘蛛覆蓋！燒掉它們！你移動的更快，但攻擊與施放速度降低，並造成較少傷害。"
   },
   "remove_covered_in_spiders": {
     "name": "火烤蜘蛛！",
@@ -2315,8 +2277,7 @@
   },
   "despair_bear_buff": {
     "name": "葛魯斯寇的絕望",
-    "description":
-      "葛魯斯寇的絕望腐蝕著你。你被緩速、受到更多傷害且視線範圍縮小。"
+    "description": "葛魯斯寇的絕望腐蝕著你。你被緩速、受到更多傷害且視線範圍縮小。"
   },
   "fearless": {
     "name": "無畏",
@@ -2478,8 +2439,7 @@
   },
   "unique_flask_gorgon_poison": {
     "name": "克拉里多的名印",
-    "description":
-      "你正受到混沌傷害，並獲得絕對受難效果。你的攻擊有機率造成中毒並增加中毒持續時間，你的暴擊不再造成額外傷害。"
+    "description": "你正受到混沌傷害，並獲得絕對受難效果。你的攻擊有機率造成中毒並增加中毒持續時間，你的暴擊不再造成額外傷害。"
   },
   "spectral_spinning_weapon": { "name": "", "description": "" },
   "unique_flask_shakari_increased_speed": {
@@ -2496,18 +2456,15 @@
   "minion_has_killed_enemy_recently": { "name": "", "description": "" },
   "aegis_fire_buff": {
     "name": "火焰聖盾",
-    "description":
-      "被擊中時，火焰傷害會先由此屏障承受。若近期沒受到火焰傷害，聖盾會回復滿溢狀態。"
+    "description": "被擊中時，火焰傷害會先由此屏障承受。若近期沒受到火焰傷害，聖盾會回復滿溢狀態。"
   },
   "aegis_cold_buff": {
     "name": "冰冷聖盾",
-    "description":
-      "被擊中時，冰冷傷害會先由此屏障承受。若近期沒受到冰冷傷害，聖盾會回復滿溢狀態。"
+    "description": "被擊中時，冰冷傷害會先由此屏障承受。若近期沒受到冰冷傷害，聖盾會回復滿溢狀態。"
   },
   "aegis_elemental_buff": {
     "name": "元素聖盾",
-    "description":
-      "被擊中時，元素傷害會先由此屏障承受。若近期沒受到元素傷害，聖盾會回復滿溢狀態。"
+    "description": "被擊中時，元素傷害會先由此屏障承受。若近期沒受到元素傷害，聖盾會回復滿溢狀態。"
   },
   "aegis_fire_depleted": {
     "name": "火焰聖盾",
@@ -2538,8 +2495,7 @@
   },
   "storm_barrier_support": {
     "name": "風暴屏障",
-    "description":
-      "因正在使用引導施放技能而獲得風暴屏障效果，減少擊中的承受閃電和物理傷害。"
+    "description": "因正在使用引導施放技能而獲得風暴屏障效果，減少擊中的承受閃電和物理傷害。"
   },
   "critical_strike_chance_on_mana_spent": { "name": "", "description": "" },
   "critical_strike_chance_unique": {
@@ -2548,8 +2504,7 @@
   },
   "her_embrace_unique": {
     "name": "女神的擁抱",
-    "description":
-      "無法被暈眩\n獲得等同於劍物理傷害123%的額外火焰傷害\n不受燃燒地面影響\n免疫冰凍、冰緩和點燃\n增加 20% 攻擊、施放和移動速度"
+    "description": "無法被暈眩\n獲得等同於劍物理傷害123%的額外火焰傷害\n不受燃燒地面影響\n免疫冰凍、冰緩和點燃\n增加 20% 攻擊、施放和移動速度"
   },
   "grasping_vines_aura": {
     "name": "緩速藤蔓",
@@ -2640,8 +2595,7 @@
   "disable_rarity_epk": { "name": "", "description": "" },
   "curse_chaos_weakness": {
     "name": "絕望",
-    "description":
-      "你被詛咒了。你被減少混沌傷害，增加受到持續傷害。擊中你的傷害造成額外混沌傷害。"
+    "description": "你被詛咒了。你被減少混沌傷害，增加受到持續傷害。擊中你的傷害造成額外混沌傷害。"
   },
   "mirage_archer_visual_buff": { "name": "", "description": "" },
   "shade_form": {

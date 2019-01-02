@@ -1,13 +1,11 @@
 {
   "KillExiles": {
     "description": "流放者克星",
-    "objective":
-      "在瓦尔克拉斯上有着13位具有传奇经历的流放者, 击败他们来获得成此成就. "
+    "objective": "在瓦尔克拉斯上有着13位具有传奇经历的流放者, 击败他们来获得成此成就. "
   },
   "FindUniques": {
     "description": "疯狂收藏家",
-    "objective":
-      "在该赛季中拥有 90 件传奇装备；请注意, 如果把其中一样交易出去, 这项成就则会显示未完成. 这些传奇在混乱赛季区与猛袭赛季区都适用. "
+    "objective": "在该赛季中拥有 90 件传奇装备；请注意, 如果把其中一样交易出去, 这项成就则会显示未完成. 这些传奇在混乱赛季区与猛袭赛季区都适用. "
   },
   "UseCurrency": {
     "description": "土豪",
@@ -15,28 +13,23 @@
   },
   "60AllClasses": {
     "description": "专家也行",
-    "objective":
-      "在猛袭赛季区中所有职业人物皆达到 60 等级以上, 在人物达到 60 等级之后死亡仍然计算此成就. "
+    "objective": "在猛袭赛季区中所有职业人物皆达到 60 等级以上, 在人物达到 60 等级之后死亡仍然计算此成就. "
   },
   "AllRecipes": {
     "description": "商人的秘方",
-    "objective":
-      "在混乱赛季区或猛袭赛季区中, 使用商人配方交易出以下道具. 请注意, 商人配方是以特定物品与商人交换特定道具, 并非从商人处购买. "
+    "objective": "在混乱赛季区或猛袭赛季区中, 使用商人配方交易出以下道具. 请注意, 商人配方是以特定物品与商人交换特定道具, 并非从商人处购买. "
   },
   "AllMaps": {
     "description": "地图冒险王",
-    "objective":
-      "在混乱赛季区与猛袭赛季区中使用地图装置开启地图, 请注意此成就不包含你所加入的地图, 而只计算你所开启的地图. "
+    "objective": "在混乱赛季区与猛袭赛季区中使用地图装置开启地图, 请注意此成就不包含你所加入的地图, 而只计算你所开启的地图. "
   },
   "ClearAllDifficulties": {
     "description": "一只都不剩",
-    "objective":
-      "在混乱赛季区或猛袭赛季区中清除所有地图的所有怪物. 你可以使用 \"/剩余怪物\" 这个指令来得知剩余怪物数量. 组队时, 一旦地图被清空, 所有在同张地图的玩家皆会被算为达成. "
+    "objective": "在混乱赛季区或猛袭赛季区中清除所有地图的所有怪物. 你可以使用 \"/剩余怪物\" 这个指令来得知剩余怪物数量. 组队时, 一旦地图被清空, 所有在同张地图的玩家皆会被算为达成. "
   },
   "NotablesKeystones": {
     "description": "天赋摸透了",
-    "objective":
-      "在混乱赛季区或猛袭赛季区中搜集以下名单内的天赋点. 请注意, 这个挑战就算你使用后悔石来重置天赋依然成立. 已经搜集过的天赋点数将会有在旁边打勾. "
+    "objective": "在混乱赛季区或猛袭赛季区中搜集以下名单内的天赋点. 请注意, 这个挑战就算你使用后悔石来重置天赋依然成立. 已经搜集过的天赋点数将会有在旁边打勾. "
   },
   "KillRareEachType": {
     "description": "稀有怪! ",
@@ -52,13 +45,11 @@
   },
   "65AllClasses": {
     "description": "初出茅庐",
-    "objective":
-      "在混乱赛季区或猛袭赛季区中江所有角色达到 65 等级, 专家级角色 65 等以后死亡仍然算达成. "
+    "objective": "在混乱赛季区或猛袭赛季区中江所有角色达到 65 等级, 专家级角色 65 等以后死亡仍然算达成. "
   },
   "FindUniquesDominationNemesis": {
     "description": "搜集狂",
-    "objective":
-      "同时持有 65 件不同的传奇装备. 请注意, 若是将持有的传奇装备交易给他人, 则该项传奇装备将会不纳入计算直到再次取得该项装备. "
+    "objective": "同时持有 65 件不同的传奇装备. 请注意, 若是将持有的传奇装备交易给他人, 则该项传奇装备将会不纳入计算直到再次取得该项装备. "
   },
   "KillUniqueBosses": {
     "description": "头目克星",
@@ -70,8 +61,7 @@
   },
   "RecipesDominationNemesis": {
     "description": "商人的秘方",
-    "objective":
-      "完成以下商人配方获取道具. 注意, 商人配方是指用指定道具与商人交换特定物品, 并非由商人处购买. "
+    "objective": "完成以下商人配方获取道具. 注意, 商人配方是指用指定道具与商人交换特定物品, 并非由商人处购买. "
   },
   "FinishNormal": {
     "description": "挑战者",
@@ -198,8 +188,7 @@
   },
   "Have15Charges": {
     "description": "充能完毕",
-    "objective":
-      "同一时间身上带有总计 15 个能量球, 包含耐力, 狂怒, 暴击能量球皆可. "
+    "objective": "同一时间身上带有总计 15 个能量球, 包含耐力, 狂怒, 暴击能量球皆可. "
   },
   "SlayBurningShockedFrozen": {
     "description": "元素大师",
@@ -297,13 +286,11 @@
   },
   "AllVaalItems": {
     "description": "瓦尔搜藏家",
-    "objective":
-      "持有 44 件指定的传奇装备来达成此成就；请注意, 如果把其中一样交易出去, 这项成就则会显示未完成. 从侵略赛季区或伏击赛季区取得的传奇物品都会纳入计算. "
+    "objective": "持有 44 件指定的传奇装备来达成此成就；请注意, 如果把其中一样交易出去, 这项成就则会显示未完成. 从侵略赛季区或伏击赛季区取得的传奇物品都会纳入计算. "
   },
   "StrongboxMods": {
     "description": "箱. 神. ",
-    "objective":
-      "开启带有以下词缀的保险箱, 请注意保险箱不需要鉴定也可完成此成就, 但必须先打倒箱子守护者. "
+    "objective": "开启带有以下词缀的保险箱, 请注意保险箱不需要鉴定也可完成此成就, 但必须先打倒箱子守护者. "
   },
   "InvaderUniqueKills": {
     "description": "击败侵略者",
@@ -311,13 +298,11 @@
   },
   "Level90Leagues": {
     "description": "练功狂",
-    "objective":
-      "在游戏中将角色练到 90 等级以上, 请注意, 如果角色达到 90 以后死亡此成就仍然成立. "
+    "objective": "在游戏中将角色练到 90 等级以上, 请注意, 如果角色达到 90 以后死亡此成就仍然成立. "
   },
   "ClearCorruptedAreas": {
     "description": "打扫干净",
-    "objective":
-      "在游戏中清除所有种类腐化区域内的所有怪物. 你可以在任意难度达成此成就, 一旦达成目标, 所有在同张地图的玩家皆会完成此成就. \r\n可以使用【/剩余怪物】这个指令来得知该地图剩余怪物数量. "
+    "objective": "在游戏中清除所有种类腐化区域内的所有怪物. 你可以在任意难度达成此成就, 一旦达成目标, 所有在同张地图的玩家皆会完成此成就. \r\n可以使用【/剩余怪物】这个指令来得知该地图剩余怪物数量. "
   },
   "KillAtziriBosses": {
     "description": "推倒皇后",
@@ -329,8 +314,7 @@
   },
   "RecipesAmbushInvasion": {
     "description": "商人的秘方",
-    "objective":
-      "在伏击赛季区或入侵赛季区中, 透过商人配方获得以下道具. 请注意, 商人配方是以特定物品与商人交换特定道具, 并非从商人处购买. "
+    "objective": "在伏击赛季区或入侵赛季区中, 透过商人配方获得以下道具. 请注意, 商人配方是以特定物品与商人交换特定道具, 并非从商人处购买. "
   },
   "Level20VaalGem": {
     "description": "瓦尔宝石大师",
@@ -374,13 +358,11 @@
   },
   "ClearAllAreasRampageBeyond": {
     "description": "一只都不剩",
-    "objective":
-      "在狂怒赛季区中清除所有地图的所有怪物. 你可以使用 \"/剩余怪物\" 这个指令来得知剩余怪物数量. 组队时, 一旦地图被清空, 所有在同张地图的玩家皆会被算为达成. "
+    "objective": "在狂怒赛季区中清除所有地图的所有怪物. 你可以使用 \"/剩余怪物\" 这个指令来得知剩余怪物数量. 组队时, 一旦地图被清空, 所有在同张地图的玩家皆会被算为达成. "
   },
   "65AllClassesRampageBeyond": {
     "description": "超越狂怒",
-    "objective":
-      "在狂怒赛季或超越赛季中将所有角色提升到 65 等级. 若是任何角色在达到 65 级之后死亡, 依然会纳入计算. "
+    "objective": "在狂怒赛季或超越赛季中将所有角色提升到 65 等级. 若是任何角色在达到 65 级之后死亡, 依然会纳入计算. "
   },
   "RampageTiers": {
     "description": "怒不可遏",
@@ -400,8 +382,7 @@
   },
   "FindUniquesRampageBeyond": {
     "description": "搜集狂",
-    "objective":
-      "在该赛季中拥有 44 件传奇装备；请注意, 如果把其中一样交易出去, 这项成就则会显示未完成. 这些传奇在狂怒与超越赛季区都适用. "
+    "objective": "在该赛季中拥有 44 件传奇装备；请注意, 如果把其中一样交易出去, 这项成就则会显示未完成. 这些传奇在狂怒与超越赛季区都适用. "
   },
   "KillUniqueBossesRampageBeyond": {
     "description": "清光头目",
@@ -409,13 +390,11 @@
   },
   "85ThreeClassesTormentBloodlines": {
     "description": "两百五十五",
-    "objective":
-      "在苦痛或血族赛季中达成至少 3 种不同角色 85 等级. 若是角色在 85 级后死亡依然后纳入计算. "
+    "objective": "在苦痛或血族赛季中达成至少 3 种不同角色 85 等级. 若是角色在 85 级后死亡依然后纳入计算. "
   },
   "IdentifyUniquesTormentBloodlines": {
     "description": "独具慧眼",
-    "objective":
-      "鉴定以下的传奇物品来达成此成就. 在苦痛和血族赛季中的传奇物品都会纳入计算. 你可以在鉴定后卖掉这些物品. "
+    "objective": "鉴定以下的传奇物品来达成此成就. 在苦痛和血族赛季中的传奇物品都会纳入计算. 你可以在鉴定后卖掉这些物品. "
   },
   "KillBloodlinePacks": {
     "description": "灭族",
@@ -427,18 +406,15 @@
   },
   "ClearMapsTormentBloodlines": {
     "description": "异界霸主",
-    "objective":
-      "在苦痛或血族赛季中击败以下每张异界地图中的所有怪物. 你可以使用 /remaining 来确认剩余只数. 每一位参与清空的队员都会在清空时被纳入计算. "
+    "objective": "在苦痛或血族赛季中击败以下每张异界地图中的所有怪物. 你可以使用 /remaining 来确认剩余只数. 每一位参与清空的队员都会在清空时被纳入计算. "
   },
   "UseRecipesTormentBloodlines": {
     "description": "稻草富翁",
-    "objective":
-      "在苦痛或血族赛季中使用商人配方交换来取得以下所有物品. 商人配方交换是指当流放者售出特定物品组合给商人时会获得的特殊物品, 而非购买商人所贩卖物品. "
+    "objective": "在苦痛或血族赛季中使用商人配方交换来取得以下所有物品. 商人配方交换是指当流放者售出特定物品组合给商人时会获得的特殊物品, 而非购买商人所贩卖物品. "
   },
   "CompleteEncountersTormentBloodlines": {
     "description": "死亡之岛王",
-    "objective":
-      "在苦痛或血族赛季中击败以下野生流放者, 开启具有以下属性的保险箱, 触碰下列神殿以及击败具有特殊复仇词缀的稀有怪物. 未鉴定的保险箱依然会纳入词缀的计算, 但仍需要击败箱子的所有守护者. "
+    "objective": "在苦痛或血族赛季中击败以下野生流放者, 开启具有以下属性的保险箱, 触碰下列神殿以及击败具有特殊复仇词缀的稀有怪物. 未鉴定的保险箱依然会纳入词缀的计算, 但仍需要击败箱子的所有守护者. "
   },
   "CompleteMissionsTormentBloodlines": {
     "description": "最佳助手",
@@ -446,48 +422,39 @@
   },
   "Level80TOBLSoftcore": {
     "description": "挑战世界王者",
-    "objective":
-      "在一个月的苦痛/血族挑战赛季标准模式中提升任一角色至 80 等. 如果角色达到 80 等以后死亡此成就仍然成立. "
+    "objective": "在一个月的苦痛/血族挑战赛季标准模式中提升任一角色至 80 等. 如果角色达到 80 等以后死亡此成就仍然成立. "
   },
   "KillUniqueBossTOBLSoftcore": {
     "description": "头目克星",
-    "objective":
-      "在一个月的苦痛/血族挑战赛季标准模式中, 至少击败下列 6 个传奇头目中的任何一名. "
+    "objective": "在一个月的苦痛/血族挑战赛季标准模式中, 至少击败下列 6 个传奇头目中的任何一名. "
   },
   "CompleteEncountersTOBLSoftcore": {
     "description": "死亡之岛怪物学家",
-    "objective":
-      "在一个月的苦痛/血族挑战赛季标准模式中, 至少击败下列 46 种罪魂或血族怪物中的 40 种. 击败被罪魂所附身的稀有或传奇怪物此成就仍然成立. "
+    "objective": "在一个月的苦痛/血族挑战赛季标准模式中, 至少击败下列 46 种罪魂或血族怪物中的 40 种. 击败被罪魂所附身的稀有或传奇怪物此成就仍然成立. "
   },
   "CompleteMissionsTOBLSoftcore": {
     "description": "打完交差",
-    "objective":
-      "在一个月的苦痛/血族挑战赛季标准模式中, 至少完成下列 21 种大师的任务中的 18 种. "
+    "objective": "在一个月的苦痛/血族挑战赛季标准模式中, 至少完成下列 21 种大师的任务中的 18 种. "
   },
   "Level80TOBLHardcore": {
     "description": "挑战世界不败王者",
-    "objective":
-      "在一个月的苦痛/血族挑战赛季专家模式中提升任一角色至 80 等. 如果角色达到 80 等以后死亡此成就仍然成立. "
+    "objective": "在一个月的苦痛/血族挑战赛季专家模式中提升任一角色至 80 等. 如果角色达到 80 等以后死亡此成就仍然成立. "
   },
   "KillUniqueBossTOBLHardcore": {
     "description": "头目克星",
-    "objective":
-      "在一个月的苦痛/血族挑战赛季专家模式中, 至少击败下列 6 个传奇头目中的任何一名. "
+    "objective": "在一个月的苦痛/血族挑战赛季专家模式中, 至少击败下列 6 个传奇头目中的任何一名. "
   },
   "CompleteEncountersTOBLHardcore": {
     "description": "死亡之岛怪物学家",
-    "objective":
-      "在一个月的苦痛/血族挑战赛季专家模式中, 至少击败下列 46 种罪魂或血族怪物中的 40 种. 击败被罪魂所附身的稀有或传奇怪物此成就仍然成立. "
+    "objective": "在一个月的苦痛/血族挑战赛季专家模式中, 至少击败下列 46 种罪魂或血族怪物中的 40 种. 击败被罪魂所附身的稀有或传奇怪物此成就仍然成立. "
   },
   "CompleteMissionsTOBLHardcore": {
     "description": "打完交差",
-    "objective":
-      "在一个月的苦痛/血族挑战赛季专家模式中, 至少完成下列 21 种大师的任务中的 18 种. "
+    "objective": "在一个月的苦痛/血族挑战赛季专家模式中, 至少完成下列 21 种大师的任务中的 18 种. "
   },
   "82ThreeClassesWarbandsTempest": {
     "description": "挑战世界之神",
-    "objective":
-      "在军团/风暴挑战赛季中, 有三种以上职业均有角色升至 82 等. 如果角色到达 82 等以后死亡成就仍然成立. "
+    "objective": "在军团/风暴挑战赛季中, 有三种以上职业均有角色升至 82 等. 如果角色到达 82 等以后死亡成就仍然成立. "
   },
   "DivinationCardsWarbandsTempest": {
     "description": "卡片大师",
@@ -499,8 +466,7 @@
   },
   "ClearTempestAreasWarbandsTempest": {
     "description": "清理干净",
-    "objective":
-      "在总共 59 种风暴中, 至少在 50 种不同风暴侵袭中的区域清空所有怪物. 快要将区域清空时可用 /remaining 指令查询剩于怪物数量. 怪物清空时所有在区域中的流放者皆算数. "
+    "objective": "在总共 59 种风暴中, 至少在 50 种不同风暴侵袭中的区域清空所有怪物. 快要将区域清空时可用 /remaining 指令查询剩于怪物数量. 怪物清空时所有在区域中的流放者皆算数. "
   },
   "KillUniqueMonstersWarbandsTempest": {
     "description": "魔物猎人",
@@ -508,18 +474,15 @@
   },
   "UseRecipesWarbandsTempest": {
     "description": "练金术士",
-    "objective":
-      "在军团/风暴挑战赛季中, 以配方方式取得以下所有物品. 配方为以贩卖特定物品组合换取物品, 从购买选择菜单直接购买将不算数. "
+    "objective": "在军团/风暴挑战赛季中, 以配方方式取得以下所有物品. 配方为以贩卖特定物品组合换取物品, 从购买选择菜单直接购买将不算数. "
   },
   "CorruptJewelsWarbandsTempest": {
     "description": "脏脏的珠宝",
-    "objective":
-      "在军团/风暴挑战赛季中, 腐化下列 41 样传奇珠宝中的 36 样. 腐化后再贩卖成就依然成立. "
+    "objective": "在军团/风暴挑战赛季中, 腐化下列 41 样传奇珠宝中的 36 样. 腐化后再贩卖成就依然成立. "
   },
   "PerformFeatsWarbandsTempest": {
     "description": "追求传奇",
-    "objective":
-      "鉴定以下的传奇物品, 击败以下的稀有怪物, 并且清除在军团/风暴挑战赛季中的以下区域里所有怪物. 传奇人物为任何以这些人物命名的传奇物品. "
+    "objective": "鉴定以下的传奇物品, 击败以下的稀有怪物, 并且清除在军团/风暴挑战赛季中的以下区域里所有怪物. 传奇人物为任何以这些人物命名的传奇物品. "
   },
   "FullClearColosseum": {
     "description": "神鬼战士",
@@ -570,8 +533,7 @@
   },
   "EquipMarakethWeapons": {
     "description": "卡拉克斯钢",
-    "objective":
-      "装备过所有种类的马拉克斯武器, 以下每种类型的装备需要各装备过一件."
+    "objective": "装备过所有种类的马拉克斯武器, 以下每种类型的装备需要各装备过一件."
   },
   "MakeFourModJewelWithAlchemy": {
     "description": "练金之石",
@@ -707,8 +669,7 @@
   },
   "TalismanClearCorruptedSideAreas": {
     "description": "清空瓦尔区域",
-    "objective":
-      "清空以下每张腐化区域中的所有怪物. 你可以使用 /remaining 来确认剩余只数. 每一位参与清空的队员都会在清空时被纳入计算. "
+    "objective": "清空以下每张腐化区域中的所有怪物. 你可以使用 /remaining 来确认剩余只数. 每一位参与清空的队员都会在清空时被纳入计算. "
   },
   "TalismanKillBearers": {
     "description": "魔符收藏家",
@@ -752,8 +713,7 @@
   },
   "TalismanClearTwinnedMaps": {
     "description": "清空双胞词地图",
-    "objective":
-      "清空以下有孪生词缀的各个地图阶级的异界地图. 你可以使用 /remaining 来确认剩余只数. 每一位参与清空的队员都会在清空时被纳入计算. "
+    "objective": "清空以下有孪生词缀的各个地图阶级的异界地图. 你可以使用 /remaining 来确认剩余只数. 每一位参与清空的队员都会在清空时被纳入计算. "
   },
   "TalismanIdentifyRigwaldUniques": {
     "description": "鉴定狼王宝物",
@@ -761,8 +721,7 @@
   },
   "TalismanVendorRecipes": {
     "description": "商人的配方清单",
-    "objective":
-      "完成以下商人配方获取道具. 注意, 商人配方是指用指定道具与商人交换特定物品, 并非由商人处购买. "
+    "objective": "完成以下商人配方获取道具. 注意, 商人配方是指用指定道具与商人交换特定物品, 并非由商人处购买. "
   },
   "TalismanKillAvatarOfThunder": {
     "description": "谁在雷",
@@ -802,8 +761,7 @@
   },
   "PerandusClearAct2Dungeons": {
     "description": "全清第二章地城",
-    "objective":
-      "全清第二章以下地图. 你可以使用 /remaining 来确认剩余怪物数量. 每一位参与清空的队员都会在清空时被纳入计算. "
+    "objective": "全清第二章以下地图. 你可以使用 /remaining 来确认剩余怪物数量. 每一位参与清空的队员都会在清空时被纳入计算. "
   },
   "PerandusUnsealLabyrinth": {
     "description": "解封迷宫",
@@ -815,8 +773,7 @@
   },
   "PerandusVendorRecipes": {
     "description": "商人的配方清单",
-    "objective":
-      "完成以下商人配方获取道具. 注意, 商人配方是指用指定道具与商人交换特定物品, 并非由商人处购买. "
+    "objective": "完成以下商人配方获取道具. 注意, 商人配方是指用指定道具与商人交换特定物品, 并非由商人处购买. "
   },
   "PerandusKillNormalActBosses": {
     "description": "小试牛刀",
@@ -828,8 +785,7 @@
   },
   "PerandusClearAct2Outdoors": {
     "description": "残酷第二章",
-    "objective":
-      "全清残酷难度或以上的第二章以下地图. 你可以使用 /remaining 来确认剩余怪物数量. 每一位参与清空的队员都会在清空时被纳入计算. "
+    "objective": "全清残酷难度或以上的第二章以下地图. 你可以使用 /remaining 来确认剩余怪物数量. 每一位参与清空的队员都会在清空时被纳入计算. "
   },
   "PerandusKillRareMonstersInCruel": {
     "description": "残酷稀有怪",
@@ -869,13 +825,11 @@
   },
   "PerandusIdentifyPerandusUnique": {
     "description": "失落的宝藏",
-    "objective":
-      "鉴定 以下5个传奇物品中的任意一个. 鉴定后可以贩卖或交易掉此传奇物品. "
+    "objective": "鉴定 以下5个传奇物品中的任意一个. 鉴定后可以贩卖或交易掉此传奇物品. "
   },
   "PerandusIdentifyLabyrinthUnique": {
     "description": "迷宫的宝藏",
-    "objective":
-      "鉴定 以下8个传奇物品中的任意一个. 鉴定后可以贩卖或交易掉此传奇物品. "
+    "objective": "鉴定 以下8个传奇物品中的任意一个. 鉴定后可以贩卖或交易掉此传奇物品. "
   },
   "PerandusOpenChests": {
     "description": "普兰德斯的宝箱",
@@ -923,8 +877,7 @@
   },
   "PerandusClearUnidentifiedMaps": {
     "description": "赌命",
-    "objective":
-      "全清以下未鉴定稀有异界地图. 你可以使用 /remaining 来确认剩余怪物数量. 每一位参与清空的队员都会在清空时被纳入计算. "
+    "objective": "全清以下未鉴定稀有异界地图. 你可以使用 /remaining 来确认剩余怪物数量. 每一位参与清空的队员都会在清空时被纳入计算. "
   },
   "PerandusKillUniqueMapBosses": {
     "description": "狩猎异界头目",
@@ -936,8 +889,7 @@
   },
   "PerandusFullClearManor": {
     "description": "直捣普兰德斯",
-    "objective":
-      "全清普兰德斯庄园异界地图. 你可以使用 /remaining 来确认剩余怪物数量. 每一位参与清空的队员都会在清空时被纳入计算. "
+    "objective": "全清普兰德斯庄园异界地图. 你可以使用 /remaining 来确认剩余怪物数量. 每一位参与清空的队员都会在清空时被纳入计算. "
   },
   "PerandusDivinationCards": {
     "description": "命运卡好玩",
@@ -949,18 +901,15 @@
   },
   "PerandusClearTwinnedMaps": {
     "description": "孪生之祸",
-    "objective":
-      "全清以下有地图词缀【孪生的】的所有地图阶级. 你可以使用 /remaining 来确认剩余怪物数量. 每一位参与清空的队员都会在清空时被纳入计算. "
+    "objective": "全清以下有地图词缀【孪生的】的所有地图阶级. 你可以使用 /remaining 来确认剩余怪物数量. 每一位参与清空的队员都会在清空时被纳入计算. "
   },
   "PerandusIdentifyTreasures": {
     "description": "独具慧眼",
-    "objective":
-      "鉴定以下 12 种传奇物品中的 4 种. 鉴定后可以贩卖或交易掉此传奇物品. "
+    "objective": "鉴定以下 12 种传奇物品中的 4 种. 鉴定后可以贩卖或交易掉此传奇物品. "
   },
   "PerandusClear8ModMaps": {
     "description": "八方云集",
-    "objective":
-      "以下 15 个地图阶级中全清 10 个拥有 8 个地图词缀的异界地图. 拥有 8 个词缀的异界地图可以透过瓦尔宝珠的腐化取得. 你可以使用 /remaining 来确认剩余怪物数量. 每一位参与清空的队员都会在清空时被纳入计算. "
+    "objective": "以下 15 个地图阶级中全清 10 个拥有 8 个地图词缀的异界地图. 拥有 8 个词缀的异界地图可以透过瓦尔宝珠的腐化取得. 你可以使用 /remaining 来确认剩余怪物数量. 每一位参与清空的队员都会在清空时被纳入计算. "
   },
   "PerandusLevel8Zana": {
     "description": "札娜是我的",
@@ -1000,8 +949,7 @@
   },
   "ProphecyFullClearSewers": {
     "description": "忍者龟",
-    "objective":
-      "在残酷或无情难度下清空以下区域. 你可以使用 /remaining 来确认剩余只数. 每一位参与清空的队员都会在清空时被纳入计算. "
+    "objective": "在残酷或无情难度下清空以下区域. 你可以使用 /remaining 来确认剩余只数. 每一位参与清空的队员都会在清空时被纳入计算. "
   },
   "ProphecyCruelQuests": {
     "description": "任务专家",
@@ -1021,8 +969,7 @@
   },
   "ProphecyClearMercilessDriedLake": {
     "description": "无情湖岸清道夫",
-    "objective":
-      "在无情难度下清空干涸湖岸. 你可以使用 /remaining 来确认剩余只数. 每一位参与清空的队员都会在清空时被纳入计算. "
+    "objective": "在无情难度下清空干涸湖岸. 你可以使用 /remaining 来确认剩余只数. 每一位参与清空的队员都会在清空时被纳入计算. "
   },
   "ProphecyFulfilOneChain": {
     "description": "串连的命运",
@@ -1042,18 +989,15 @@
   },
   "ProphecyVendorRecipes": {
     "description": "我爱行商",
-    "objective":
-      "完成以下商人配方获取道具. 注意, 商人配方是指用指定道具与商人交换特定物品, 并非由商人处购买. "
+    "objective": "完成以下商人配方获取道具. 注意, 商人配方是指用指定道具与商人交换特定物品, 并非由商人处购买. "
   },
   "ProphecyLevelGem": {
     "description": "宝石等级",
-    "objective":
-      "将一个技能宝石或辅助技能宝石提升至等级 20. 完成后可以贩卖或交易掉此宝石. "
+    "objective": "将一个技能宝石或辅助技能宝石提升至等级 20. 完成后可以贩卖或交易掉此宝石. "
   },
   "ProphecyUniqueStrongbox": {
     "description": "一点都不保险",
-    "objective":
-      "开启下列其中一个传奇保险箱. 保险箱不需要先行鉴定. 必须消灭所有守护保险箱的怪物才算开启. "
+    "objective": "开启下列其中一个传奇保险箱. 保险箱不需要先行鉴定. 必须消灭所有守护保险箱的怪物才算开启. "
   },
   "ProphecyUpgradeHideout": {
     "description": "豪宅",
@@ -1073,8 +1017,7 @@
   },
   "ProphecyIdentifyUniques": {
     "description": "鉴赏家",
-    "objective":
-      "鉴定 50 个传奇物品. 鉴定后可以交易或丢弃该传奇物品. 注意, 同时快速鉴定多个传奇物品可能导致系统数量计算失败. "
+    "objective": "鉴定 50 个传奇物品. 鉴定后可以交易或丢弃该传奇物品. 注意, 同时快速鉴定多个传奇物品可能导致系统数量计算失败. "
   },
   "ProphecyCompleteEncounters3": {
     "description": "经历丰富 III",
@@ -1094,13 +1037,11 @@
   },
   "ProphecyClearUnidentifiedRareMaps": {
     "description": "探险家",
-    "objective":
-      "在未鉴定的情况下清空以下稀有异界地图. 你可以使用 /remaining 来确认剩余只数. 每一位参与清空的队员都会在清空时被纳入计算. "
+    "objective": "在未鉴定的情况下清空以下稀有异界地图. 你可以使用 /remaining 来确认剩余只数. 每一位参与清空的队员都会在清空时被纳入计算. "
   },
   "ProphecyUnsealEndgameLabyrinth": {
     "description": "解封终极帝王试炼",
-    "objective":
-      "完成异界地图中出现的所有种类之升华试炼, 解锁终极帝王试炼迷宫. "
+    "objective": "完成异界地图中出现的所有种类之升华试炼, 解锁终极帝王试炼迷宫. "
   },
   "ProphecyKillMapBosses": {
     "description": "受死吧, 异界头目",
@@ -1120,13 +1061,11 @@
   },
   "ProphecyClearTwinnedMaps": {
     "description": "一石二鸟",
-    "objective":
-      "清空以下带有【孪生的】词缀之各个地图阶级的异界地图. 你可以使用 /remaining 来确认剩余只数. 每一位参与清空的队员都会在清空时被纳入计算. "
+    "objective": "清空以下带有【孪生的】词缀之各个地图阶级的异界地图. 你可以使用 /remaining 来确认剩余只数. 每一位参与清空的队员都会在清空时被纳入计算. "
   },
   "ProphecyGetMapDrops": {
     "description": "无限循环",
-    "objective":
-      "击败 300 个掉落至少 1 个地图的异界地图头目. 掉落的地图不需要被分配给你也会列入计算. "
+    "objective": "击败 300 个掉落至少 1 个地图的异界地图头目. 掉落的地图不需要被分配给你也会列入计算. "
   },
   "ProphecyCompleteEncounters4": {
     "description": "经历丰富 IV",
@@ -1134,8 +1073,7 @@
   },
   "ProphecyClear8ModMaps": {
     "description": "不能再多",
-    "objective":
-      "清空 10 个以下带有 8 个词缀之各个地图阶级的异界地图. 使用瓦尔珠宝有机会让地图带有 8 个词缀. 你可以使用 /remaining 来确认剩余只数. 每一位参与清空的队员都会在清空时被纳入计算. "
+    "objective": "清空 10 个以下带有 8 个词缀之各个地图阶级的异界地图. 使用瓦尔珠宝有机会让地图带有 8 个词缀. 你可以使用 /remaining 来确认剩余只数. 每一位参与清空的队员都会在清空时被纳入计算. "
   },
   "ProphecyEndgameGrinds": {
     "description": "霸凌",
@@ -1215,8 +1153,7 @@
   },
   "EssenceVendorRecipes": {
     "description": "获取通货的捷径",
-    "objective":
-      "完成以下商人配方获取道具. 注意, 商人配方是指用指定道具与商人交换特定物品, 并非由商人处购买. "
+    "objective": "完成以下商人配方获取道具. 注意, 商人配方是指用指定道具与商人交换特定物品, 并非由商人处购买. "
   },
   "EssenceUseEssenceTiers": {
     "description": "精华使用者",
@@ -1228,8 +1165,7 @@
   },
   "EssenceLevelGem": {
     "description": "无暇的宝石",
-    "objective":
-      "将一个技能宝石或辅助技能宝石提升至等级 20. 完成后可以贩卖或交易掉此宝石. "
+    "objective": "将一个技能宝石或辅助技能宝石提升至等级 20. 完成后可以贩卖或交易掉此宝石. "
   },
   "EssenceIdentifyUniques": {
     "description": "传奇鉴定师",
@@ -1269,8 +1205,7 @@
   },
   "EssenceCompleteTwinnedMaps": {
     "description": "双子终结者",
-    "objective":
-      "在下列拥有【孪生的】词缀的 15 阶地图中, 完成其中的 10 张. 只有成功击败地图内的传奇头目后才视作完成."
+    "objective": "在下列拥有【孪生的】词缀的 15 阶地图中, 完成其中的 10 张. 只有成功击败地图内的传奇头目后才视作完成."
   },
   "EssenceIdentifyRareBaseType": {
     "description": "鉴定稀有物品",
@@ -1282,18 +1217,15 @@
   },
   "EssenceCompleteUniqueMaps": {
     "description": "传奇地图挑战者",
-    "objective":
-      "在下列 16 张传奇地图中, 完成其中任意的 10 张. 击败地图内的传奇头目, 或打开指定的传奇宝箱才能视作完成该地图."
+    "objective": "在下列 16 张传奇地图中, 完成其中任意的 10 张. 击败地图内的传奇头目, 或打开指定的传奇宝箱才能视作完成该地图."
   },
   "EssenceCompleteUnidentifiedRareMaps": {
     "description": "勇者无畏",
-    "objective":
-      "以下 15 个 稀有 地图中完成 10 个处于未鉴定状态的异界地图. 只有成功击败地图内的传奇头目后才视作完成."
+    "objective": "以下 15 个 稀有 地图中完成 10 个处于未鉴定状态的异界地图. 只有成功击败地图内的传奇头目后才视作完成."
   },
   "EssenceUncoverAtlas": {
     "description": "探索异界图鉴",
-    "objective":
-      "完成至少 100 张不同的异界地图. 击败地图内的传奇头目, 或打开指定的传奇宝箱才能视作完成该地图."
+    "objective": "完成至少 100 张不同的异界地图. 击败地图内的传奇头目, 或打开指定的传奇宝箱才能视作完成该地图."
   },
   "EssenceKillDeadlyBosses": {
     "description": "受死吧, 虚空守卫",
@@ -1357,8 +1289,7 @@
   },
   "BreachVendorRecipes": {
     "description": "商人的配方清单",
-    "objective":
-      "完成以下商人配方获取道具. 注意, 商人配方是指用指定道具与商人交换特定物品, 并非由商人处购买. "
+    "objective": "完成以下商人配方获取道具. 注意, 商人配方是指用指定道具与商人交换特定物品, 并非由商人处购买. "
   },
   "BreachGainSplinters": {
     "description": "裂片收集者",
@@ -1370,8 +1301,7 @@
   },
   "BreachUniqueStrongbox": {
     "description": "你有看到那个箱子吗? ",
-    "objective":
-      "开启任一以下传奇保险箱. 传奇保险箱不需要鉴定亦能达成条件. 必须将开启保险箱后出现的怪物击败. "
+    "objective": "开启任一以下传奇保险箱. 传奇保险箱不需要鉴定亦能达成条件. 必须将开启保险箱后出现的怪物击败. "
   },
   "BreachKillMercilessRares": {
     "description": "就决定是你了, 无情稀有怪! ",
@@ -1407,8 +1337,7 @@
   },
   "BreachLevelGem": {
     "description": "保证不饿死",
-    "objective":
-      "将一个技能宝石或辅助技能宝石提升至等级 20. 完成后可以贩卖或交易此宝石. "
+    "objective": "将一个技能宝石或辅助技能宝石提升至等级 20. 完成后可以贩卖或交易此宝石. "
   },
   "BreachIdentifyBreachUniques": {
     "description": "裂隙是你? ",
@@ -1440,8 +1369,7 @@
   },
   "BreachCompleteUnidentifiedRareMaps": {
     "description": "打, 都可以打! ",
-    "objective":
-      "在未鉴定的情况下完成任10阶以下稀有异界地图. 击败地图中的传奇头目将会完成该地图. 若该地图中没有传奇头目则需开启特定目标宝箱. "
+    "objective": "在未鉴定的情况下完成任10阶以下稀有异界地图. 击败地图中的传奇头目将会完成该地图. 若该地图中没有传奇头目则需开启特定目标宝箱. "
   },
   "BreachSextantMods": {
     "description": "我要成为领航王",
@@ -1449,13 +1377,11 @@
   },
   "BreachAtlasMission": {
     "description": "舆图特调",
-    "objective":
-      "完成舆图中25张11阶以上地图的特殊条件. 击败地图中的传奇头目将会完成该地图, 若该地图中没有传奇头目则需开启特定目标宝箱. "
+    "objective": "完成舆图中25张11阶以上地图的特殊条件. 击败地图中的传奇头目将会完成该地图, 若该地图中没有传奇头目则需开启特定目标宝箱. "
   },
   "BreachCompleteTwinnedMaps": {
     "description": "一矢双穿",
-    "objective":
-      "完成至少以下15阶拥有「孪生的」词缀异界地图. 击败地图中的传奇头目将会完成该地图. "
+    "objective": "完成至少以下15阶拥有「孪生的」词缀异界地图. 击败地图中的传奇头目将会完成该地图. "
   },
   "BreachDivinationCardStacks": {
     "description": "结束这一回合",
@@ -1463,8 +1389,7 @@
   },
   "BreachComplete10000MapTiers": {
     "description": "有氧阶梯",
-    "objective":
-      "完成地图阶级总合10000阶. 注：完成一张1阶地图增加1阶, 完成一张2阶地图增加2阶, 以此类推. 札娜所开启的地图不计算在此挑战内. "
+    "objective": "完成地图阶级总合10000阶. 注：完成一张1阶地图增加1阶, 完成一张2阶地图增加2阶, 以此类推. 札娜所开启的地图不计算在此挑战内. "
   },
   "BreachKillTheShaper": {
     "description": "就决定是你了, 塑界者! ",
@@ -1488,8 +1413,7 @@
   },
   "LegacyVendorRecipes": {
     "description": "商人清单上的物品",
-    "objective":
-      "完成以下商人配方获取道具. 注意, 商人配方是指用指定道具与商人交换特定物品, 并非在商人处购买. "
+    "objective": "完成以下商人配方获取道具. 注意, 商人配方是指用指定道具与商人交换特定物品, 并非在商人处购买. "
   },
   "LegacyNormalQuests": {
     "description": "完成这些普通任务",
@@ -1573,8 +1497,7 @@
   },
   "LegacyLevelGem": {
     "description": "将一颗宝石升级至20级",
-    "objective":
-      "将一个技能宝石或辅助技能宝石提升至等级 20. 完成后可以贩卖或交易此宝石. "
+    "objective": "将一个技能宝石或辅助技能宝石提升至等级 20. 完成后可以贩卖或交易此宝石. "
   },
   "LegacyKillTalismanBosses": {
     "description": "击败魔符头目",
@@ -1602,8 +1525,7 @@
   },
   "LegacyCompleteUnidedRareMaps": {
     "description": "完成传奇稀有地图",
-    "objective":
-      "在未鉴定的情况下完成16张稀有异界地图中的任意10张. 击败地图中的传奇头目将会完成该地图. "
+    "objective": "在未鉴定的情况下完成16张稀有异界地图中的任意10张. 击败地图中的传奇头目将会完成该地图. "
   },
   "LegacyKillWarbandLeaders": {
     "description": "击败这些军团领袖",
@@ -1611,18 +1533,15 @@
   },
   "LegacyCompleteTwinnedMaps": {
     "description": "完成双子地图",
-    "objective":
-      "完成以下15阶拥有孪生词缀的异界地图. 击败地图中的传奇头目将会完成该地图. "
+    "objective": "完成以下15阶拥有孪生词缀的异界地图. 击败地图中的传奇头目将会完成该地图. "
   },
   "LegacyComplete8ModMaps": {
     "description": "击败8词缀地图头目",
-    "objective":
-      "完成以下15阶拥有8个词缀的异界地图. 8词缀地图有出现瓦尔法珠腐化密境的可能. 击败地图中的传奇头目将会完成该地图. 六分仪词缀不算在8个词缀中. "
+    "objective": "完成以下15阶拥有8个词缀的异界地图. 8词缀地图有出现瓦尔法珠腐化密境的可能. 击败地图中的传奇头目将会完成该地图. 六分仪词缀不算在8个词缀中. "
   },
   "LegacyCompleteUniqueMaps": {
     "description": "完成传奇地图",
-    "objective":
-      "在你的异界图鉴上完成16张传奇地图中的任意12张. 击败地图中的传奇头目将会完成该地图. 若地图中没有传奇头目则需开启特定宝箱. "
+    "objective": "在你的异界图鉴上完成16张传奇地图中的任意12张. 击败地图中的传奇头目将会完成该地图. 若地图中没有传奇头目则需开启特定宝箱. "
   },
   "LegacyCompleteYellowRedMaps": {
     "description": "三重联盟T6+地图",
@@ -1664,8 +1583,7 @@
   },
   "CompleteTenModMap": {
     "description": "冗长清单",
-    "objective":
-      "完成一张拥有10个或以上词缀的地图. (六分仪或札娜提供的额外词缀也同样有效)"
+    "objective": "完成一张拥有10个或以上词缀的地图. (六分仪或札娜提供的额外词缀也同样有效)"
   },
   "OpenAndEnterAMap": {
     "description": "小小的一步",
@@ -1795,8 +1713,7 @@
   },
   "HarbingerVendorRecipes": {
     "description": "商人秘方清单",
-    "objective":
-      "使用商店配方获取道具. 注意, 商店配方指的是, 将指定物品出售给NPC交换特定物品, 而并非由NPC处直接购买. "
+    "objective": "使用商店配方获取道具. 注意, 商店配方指的是, 将指定物品出售给NPC交换特定物品, 而并非由NPC处直接购买. "
   },
   "HarbingerDefeatHarbingerTypes": {
     "description": "击败以下先驱者",
@@ -1888,8 +1805,7 @@
   },
   "HarbingerCompleteUnidedRareMaps": {
     "description": "完成未鉴定的稀有地图",
-    "objective":
-      "在未鉴定的情况下完成任10阶以下稀有异界地图. 击败地图中的传奇头目便可完成该地图. "
+    "objective": "在未鉴定的情况下完成任10阶以下稀有异界地图. 击败地图中的传奇头目便可完成该地图. "
   },
   "HarbingerLevel90": {
     "description": "达到90级",
@@ -1897,8 +1813,7 @@
   },
   "HarbingerLevelGem": {
     "description": "将一颗宝石升到20级",
-    "objective":
-      "将一块技能宝石或辅助技能宝石提升至20级. 完成后可以贩卖或交易此宝石. "
+    "objective": "将一块技能宝石或辅助技能宝石提升至20级. 完成后可以贩卖或交易此宝石. "
   },
   "HarbingerUpgradePantheonPowers": {
     "description": "升级万神殿",
@@ -1906,18 +1821,15 @@
   },
   "HarbingerCompleteTwinnedMaps": {
     "description": "双子终结者",
-    "objective":
-      "完成以下15阶拥有「孪生的」词缀的异界地图. 击败地图中的传奇头目将会完成该地图. "
+    "objective": "完成以下15阶拥有「孪生的」词缀的异界地图. 击败地图中的传奇头目将会完成该地图. "
   },
   "HarbingerComplete8ModMaps": {
     "description": "完成带有八个词缀的地图",
-    "objective":
-      "完成以下15阶拥有8个词缀的地图. 使用瓦尔珠宝有机会让地图带有 8 个词缀. 击杀地图内的传奇Boss即可完成地图. 本成就不计算六分仪附加的词缀. "
+    "objective": "完成以下15阶拥有8个词缀的地图. 使用瓦尔珠宝有机会让地图带有 8 个词缀. 击杀地图内的传奇Boss即可完成地图. 本成就不计算六分仪附加的词缀. "
   },
   "HarbingerCompleteUniqueMaps": {
     "description": "完成传奇地图",
-    "objective":
-      "在异界图鉴中完成任12阶传奇异界地图. 击败地图中的传奇头目将会完成该地图. 若该地图中没有传奇头目则需开启特定目标宝箱. "
+    "objective": "在异界图鉴中完成任12阶传奇异界地图. 击败地图中的传奇头目将会完成该地图. 若该地图中没有传奇头目则需开启特定目标宝箱. "
   },
   "HarbingerCompleteXMapBossGrind": {
     "description": "击败地图头目",
@@ -1949,8 +1861,7 @@
   },
   "AbyssVendorRecipes": {
     "description": "商人的秘方",
-    "objective":
-      "完成以下商人配方获取道具。 注意， 商人配方是指用指定道具与商人交换特定物品， 并非在商人处直接购买。"
+    "objective": "完成以下商人配方获取道具。 注意， 商人配方是指用指定道具与商人交换特定物品， 并非在商人处直接购买。"
   },
   "AbyssCompleteEncounters1": {
     "description": "完成这些遭遇战I",
@@ -2010,8 +1921,7 @@
   },
   "AbyssElderShaperEnemy": {
     "description": "击败被感化的敌人",
-    "objective":
-      "按照以下要求击败列出的怪物。并且必须在受到塑界者或裂界者影响的地图上击败他们。"
+    "objective": "按照以下要求击败列出的怪物。并且必须在受到塑界者或裂界者影响的地图上击败他们。"
   },
   "AbyssCompleteZanaMissions": {
     "description": "完成札娜任务",
@@ -2023,8 +1933,7 @@
   },
   "AbyssCompleteUnidedRareMaps": {
     "description": "完成未鉴定的稀有地图",
-    "objective":
-      "在未鉴定的情况下完成16张稀有异界地图中的任意10张. 击败地图中的传奇头目将会完成该地图.   "
+    "objective": "在未鉴定的情况下完成16张稀有异界地图中的任意10张. 击败地图中的传奇头目将会完成该地图.   "
   },
   "AbyssShapeFollowingTiers": {
     "description": "地图塑型",
@@ -2064,8 +1973,7 @@
   },
   "AbyssLevelGem": {
     "description": "将一颗宝石升到20级",
-    "objective":
-      "将一块技能宝石或辅助技能宝石提升至20级. 完成后可以贩卖或交易此宝石. "
+    "objective": "将一块技能宝石或辅助技能宝石提升至20级. 完成后可以贩卖或交易此宝石. "
   },
   "AbyssEndgameChallenge2": {
     "description": "鉴定传奇",
@@ -2073,13 +1981,11 @@
   },
   "AbyssCompleteTwinnedMaps": {
     "description": "双子终结者",
-    "objective":
-      "完成以下带有「孪生的」词缀的异界地图。击败地图中的传奇头目将会完成该地图。"
+    "objective": "完成以下带有「孪生的」词缀的异界地图。击败地图中的传奇头目将会完成该地图。"
   },
   "AbyssComplete8ModMaps": {
     "description": "完成带有八个词缀的地图",
-    "objective":
-      "完成以下15阶拥有8个词缀的地图。使用瓦尔珠宝有机会让地图带有 8 个词缀。击杀地图内的传奇首领即可完成地图。本成就不计算六分仪和札娜附加的词缀。"
+    "objective": "完成以下15阶拥有8个词缀的地图。使用瓦尔珠宝有机会让地图带有 8 个词缀。击杀地图内的传奇首领即可完成地图。本成就不计算六分仪和札娜附加的词缀。"
   },
   "AbyssSextantChallenge": {
     "description": "完成这些六分仪词缀",
@@ -2091,8 +1997,7 @@
   },
   "AbyssCompleteUniqueMaps": {
     "description": "完成传奇地图",
-    "objective":
-      "在你的异界图鉴上完成17张传奇地图中的任意14张。击败地图中的传奇头目将会完成该地图。若地图中没有传奇头目则需开启特定宝箱。"
+    "objective": "在你的异界图鉴上完成17张传奇地图中的任意14张。击败地图中的传奇头目将会完成该地图。若地图中没有传奇头目则需开启特定宝箱。"
   },
   "AbyssCompleteDeadlyEncounters": {
     "description": "完成致命遭遇战",

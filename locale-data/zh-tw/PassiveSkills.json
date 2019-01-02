@@ -950,8 +950,7 @@
   "fury_bolts1132": { "name": "破空彈", "flavourtext": "" },
   "minion_instability1133": {
     "name": "復仇之靈",
-    "flavourtext":
-      "即使已經死亡，它們依然有它們的用處 ─ 只是需要一點小小的激勵罷了。"
+    "flavourtext": "即使已經死亡，它們依然有它們的用處 ─ 只是需要一點小小的激勵罷了。"
   },
   "conduit1135": {
     "name": "能量連結",
@@ -971,8 +970,7 @@
   },
   "unwavering_stance1139": {
     "name": "烈士意志",
-    "flavourtext":
-      "堅定你的立場，孩子，信任你的直覺。疼痛是短暫的，勝利是永恆的。"
+    "flavourtext": "堅定你的立場，孩子，信任你的直覺。疼痛是短暫的，勝利是永恆的。"
   },
   "chaos_inoculation1141": {
     "name": "異靈之體",
@@ -984,8 +982,7 @@
   },
   "blood_magic1143": {
     "name": "祭血術",
-    "flavourtext":
-      "劃開你的血管，獻上你的鮮血，並從噴濺而出的血液中享受充能的狂喜。"
+    "flavourtext": "劃開你的血管，獻上你的鮮血，並從噴濺而出的血液中享受充能的狂喜。"
   },
   "accuracy1144": { "name": "命中和減少魔力消耗", "flavourtext": "" },
   "accuracy1145": { "name": "命中和減少魔力消耗", "flavourtext": "" },
@@ -1011,13 +1008,11 @@
   "body_and_soul1173": { "name": "鋼之信仰", "flavourtext": "" },
   "necromantic_aegis1175": {
     "name": "靈能神盾",
-    "flavourtext":
-      "寵物阿...我賜與你所有 — 我的信任、我的力量與我的守護。可別讓我失望了啊。"
+    "flavourtext": "寵物阿...我賜與你所有 — 我的信任、我的力量與我的守護。可別讓我失望了啊。"
   },
   "pain_attunement1178": {
     "name": "苦痛靈曲",
-    "flavourtext":
-      "無需恐懼，擁抱痛苦並將其喝下；你的敵人，將會受到十倍的奉還。"
+    "flavourtext": "無需恐懼，擁抱痛苦並將其喝下；你的敵人，將會受到十倍的奉還。"
   },
   "elemental_equilibrium1177": {
     "name": "元素之相",
@@ -1033,8 +1028,7 @@
   },
   "point_blank1182": {
     "name": "零點射擊",
-    "flavourtext":
-      "直到射穿你的敵人之前，記得盯著他們的眼睛 — 並好好享受他們的恐懼。"
+    "flavourtext": "直到射穿你的敵人之前，記得盯著他們的眼睛 — 並好好享受他們的恐懼。"
   },
   "arrow_dodging1183": {
     "name": "箭矢閃躍",
@@ -1042,8 +1036,7 @@
   },
   "phase_acrobatics1184": {
     "name": "移靈換影",
-    "flavourtext":
-      "在歷經成千上萬的練習之後，閃躲法術已成了反射動作而無需思考。"
+    "flavourtext": "在歷經成千上萬的練習之後，閃躲法術已成了反射動作而無需思考。"
   },
   "whispers_of_doom1185": {
     "name": "滅世之語",
@@ -1164,8 +1157,7 @@
   "critical_strike_multiplier1305": { "name": "暴擊加成", "flavourtext": "" },
   "ghost_reaver1306": {
     "name": "靈能護體",
-    "flavourtext":
-      "我將奴役你的靈魂，而你得面臨兩次死亡...對抗我而死，以及為我而死。"
+    "flavourtext": "我將奴役你的靈魂，而你得面臨兩次死亡...對抗我而死，以及為我而死。"
   },
   "axe_mastery1309": { "name": "斧的專精", "flavourtext": "" },
   "axe_mastery1310": { "name": "斧的專精", "flavourtext": "" },
@@ -1232,8 +1224,7 @@
   "life1415": { "name": "生命", "flavourtext": "" },
   "vaal_pact1420": {
     "name": "瓦爾冥約",
-    "flavourtext":
-      "在與先祖定下冥約之後...從此我將只能從蹂躪敵人的肉體中得到心靈的寄託，直到永遠。"
+    "flavourtext": "在與先祖定下冥約之後...從此我將只能從蹂躪敵人的肉體中得到心靈的寄託，直到永遠。"
   },
   "staff_block1422": { "name": "長杖格擋", "flavourtext": "" },
   "evasion_and_energy_shield1423": {
@@ -1283,8 +1274,7 @@
   "infused_shield1468": { "name": "靈盾強化", "flavourtext": "" },
   "keystone_life_regen_to_ES_regen1469": {
     "name": "狂熱誓言",
-    "flavourtext":
-      "撕裂我的肉體、打斷我的骨頭吧。即使如此，我的精神依然永存不滅。"
+    "flavourtext": "撕裂我的肉體、打斷我的骨頭吧。即使如此，我的精神依然永存不滅。"
   },
   "mana_on_kill1475": { "name": "魔力", "flavourtext": "" },
   "mana_on_kill1476": { "name": "魔力", "flavourtext": "" },
@@ -1417,8 +1407,7 @@
   "harrier1542": { "name": "海獵鷹", "flavourtext": "" },
   "avatar_of_fire1543": {
     "name": "火之化身",
-    "flavourtext":
-      "「我在夢境之中看到了一位偉大的戰士...皮膚被燒成焦黑，拳頭纏繞著火焰。」"
+    "flavourtext": "「我在夢境之中看到了一位偉大的戰士...皮膚被燒成焦黑，拳頭纏繞著火焰。」"
   },
   "mana_shield1544": {
     "name": "心靈昇華",
@@ -2651,8 +2640,7 @@
   "poison_bleed_notable_2181": { "name": "三流手段", "flavourtext": "" },
   "damage_ailment_critical_keystone_2182": {
     "name": "絕對受難",
-    "flavourtext":
-      "你的敵人不會祈求你憐憫他們可悲的人生，只求給他們死個痛快吧。"
+    "flavourtext": "你的敵人不會祈求你憐憫他們可悲的人生，只求給他們死個痛快吧。"
   },
   "poison_damage2183": { "name": "中毒傷害", "flavourtext": "" },
   "poison_chance2184": { "name": "中毒機率", "flavourtext": "" },

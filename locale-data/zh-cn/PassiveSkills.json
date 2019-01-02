@@ -953,8 +953,7 @@
   "fury_bolts1132": { "name": "破空弹", "flavourtext": "" },
   "minion_instability1133": {
     "name": "复仇之灵",
-    "flavourtext":
-      "即使已经死亡, 它们依然有它们的用处 ─ 只是需要一点小小的激励罢了. "
+    "flavourtext": "即使已经死亡, 它们依然有它们的用处 ─ 只是需要一点小小的激励罢了. "
   },
   "conduit1135": {
     "name": "能量连接",
@@ -974,8 +973,7 @@
   },
   "unwavering_stance1139": {
     "name": "烈士意志",
-    "flavourtext":
-      "坚定你的立场, 孩子, 信任你的直觉. 疼痛是短暂的, 胜利是永恒的. "
+    "flavourtext": "坚定你的立场, 孩子, 信任你的直觉. 疼痛是短暂的, 胜利是永恒的. "
   },
   "chaos_inoculation1141": {
     "name": "异灵之体",
@@ -987,8 +985,7 @@
   },
   "blood_magic1143": {
     "name": "祭血术",
-    "flavourtext":
-      "划开你的血管, 献上你的鲜血, 并从喷溅而出的血液中享受充能的狂喜. "
+    "flavourtext": "划开你的血管, 献上你的鲜血, 并从喷溅而出的血液中享受充能的狂喜. "
   },
   "accuracy1144": { "name": "命中和减少魔力消耗", "flavourtext": "" },
   "accuracy1145": { "name": "命中和减少魔力消耗", "flavourtext": "" },
@@ -1014,13 +1011,11 @@
   "body_and_soul1173": { "name": "钢之信仰", "flavourtext": "" },
   "necromantic_aegis1175": {
     "name": "灵能神盾",
-    "flavourtext":
-      "宠物阿...我赐与你所有 — 我的信任、我的力量与我的守护. 可别让我失望了啊. "
+    "flavourtext": "宠物阿...我赐与你所有 — 我的信任、我的力量与我的守护. 可别让我失望了啊. "
   },
   "pain_attunement1178": {
     "name": "苦痛灵曲",
-    "flavourtext":
-      "无需恐惧, 拥抱痛苦并将其喝下；你的敌人, 将会受到十倍的奉还. "
+    "flavourtext": "无需恐惧, 拥抱痛苦并将其喝下；你的敌人, 将会受到十倍的奉还. "
   },
   "elemental_equilibrium1177": {
     "name": "元素之相",
@@ -1036,8 +1031,7 @@
   },
   "point_blank1182": {
     "name": "零点射击",
-    "flavourtext":
-      "直到射穿你的敌人之前, 记得盯着他们的眼睛 — 并好好享受他们的恐惧. "
+    "flavourtext": "直到射穿你的敌人之前, 记得盯着他们的眼睛 — 并好好享受他们的恐惧. "
   },
   "arrow_dodging1183": {
     "name": "箭矢闪跃",
@@ -1045,8 +1039,7 @@
   },
   "phase_acrobatics1184": {
     "name": "移灵换影",
-    "flavourtext":
-      "在历经成千上万的练习之后, 闪躲法术已成了反射动作而无需思考. "
+    "flavourtext": "在历经成千上万的练习之后, 闪躲法术已成了反射动作而无需思考. "
   },
   "whispers_of_doom1185": { "name": "灭世之语", "flavourtext": "" },
   "fitness1186": { "name": "奉献", "flavourtext": "" },
@@ -1167,8 +1160,7 @@
   "critical_strike_multiplier1305": { "name": "暴击伤害", "flavourtext": "" },
   "ghost_reaver1306": {
     "name": "灵能护体",
-    "flavourtext":
-      "我将奴役你的灵魂, 而你得面临两次死亡...对抗我而死, 以及为我而死. "
+    "flavourtext": "我将奴役你的灵魂, 而你得面临两次死亡...对抗我而死, 以及为我而死. "
   },
   "axe_mastery1309": { "name": "斧的专精", "flavourtext": "" },
   "axe_mastery1310": { "name": "斧的专精", "flavourtext": "" },
@@ -1235,8 +1227,7 @@
   "life1415": { "name": "生命", "flavourtext": "" },
   "vaal_pact1420": {
     "name": "瓦尔冥约",
-    "flavourtext":
-      "在与先祖定下冥约之后...从此我将只能从蹂躏敌人的肉体中得到心灵的寄托, 直到永远. "
+    "flavourtext": "在与先祖定下冥约之后...从此我将只能从蹂躏敌人的肉体中得到心灵的寄托, 直到永远. "
   },
   "staff_block1422": { "name": "长杖格挡", "flavourtext": "" },
   "evasion_and_energy_shield1423": {
@@ -1286,8 +1277,7 @@
   "infused_shield1468": { "name": "灵盾强化", "flavourtext": "" },
   "keystone_life_regen_to_ES_regen1469": {
     "name": "狂热誓言",
-    "flavourtext":
-      "撕裂我的肉体、打断我的骨头吧. 即使如此, 我的精神依然永存不灭. "
+    "flavourtext": "撕裂我的肉体、打断我的骨头吧. 即使如此, 我的精神依然永存不灭. "
   },
   "mana_on_kill1475": { "name": "魔力", "flavourtext": "" },
   "mana_on_kill1476": { "name": "魔力", "flavourtext": "" },
@@ -1420,8 +1410,7 @@
   "harrier1542": { "name": "海猎鹰", "flavourtext": "" },
   "avatar_of_fire1543": {
     "name": "火之化身",
-    "flavourtext":
-      "【我在梦境之中看到了一位伟大的战士...皮肤被烧成焦黑, 拳头缠绕着火焰. 】"
+    "flavourtext": "【我在梦境之中看到了一位伟大的战士...皮肤被烧成焦黑, 拳头缠绕着火焰. 】"
   },
   "mana_shield1544": {
     "name": "心灵升华",
@@ -2672,8 +2661,7 @@
   "weapon_elemental_mastery2171": { "name": "武器元素精通", "flavourtext": "" },
   "power_charge_keystone2172": {
     "name": "暴击能量球",
-    "flavourtext":
-      "当要获得耐力球或狂怒球时, 反而获得一颗暴击球取代.\r\n无法获得狂怒球.\r\n无法获得耐力球."
+    "flavourtext": "当要获得耐力球或狂怒球时, 反而获得一颗暴击球取代.\r\n无法获得狂怒球.\r\n无法获得耐力球."
   },
   "staff_block2173": { "name": "长杖格挡", "flavourtext": "" },
   "staff_critical_notable2174": { "name": "长杖化身", "flavourtext": "" },

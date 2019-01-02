@@ -12,8 +12,7 @@
   "poison": { "name": "中毒", "description": "你受到混沌伤害. " },
   "blood_rage": {
     "name": "鲜血狂怒",
-    "description":
-      "根据生命和能量护盾的多少受到持续的物理伤害, 同时增加生命偷取和攻击速度, 击败敌人会刷新技能持续时间并获得一个狂怒能量球. "
+    "description": "根据生命和能量护盾的多少受到持续的物理伤害, 同时增加生命偷取和攻击速度, 击败敌人会刷新技能持续时间并获得一个狂怒能量球. "
   },
   "righteous_fire": {
     "name": "正义之火",
@@ -173,8 +172,7 @@
   },
   "phase_run": {
     "name": "相位奔驰",
-    "description":
-      "你的移动速度增加, 可以穿越敌人. 发动攻击会提前结束增益, 但该次攻击会造成额外伤害. "
+    "description": "你的移动速度增加, 可以穿越敌人. 发动攻击会提前结束增益, 但该次攻击会造成额外伤害. "
   },
   "monster_magic_effect_buff": { "name": "", "description": "" },
   "monster_rare_effect_buff": { "name": "", "description": "" },
@@ -201,13 +199,11 @@
   },
   "curse_warlords_mark": {
     "name": "督军印记",
-    "description":
-      "你被诅咒了, 将更容易被眩晕且晕眩更久, 敌人击中你时获得生命与魔力偷取, 你被击败时可能为其提供耐力球. "
+    "description": "你被诅咒了, 将更容易被眩晕且晕眩更久, 敌人击中你时获得生命与魔力偷取, 你被击败时可能为其提供耐力球. "
   },
   "curse_punishment": {
     "name": "惩戒",
-    "description":
-      "你被诅咒了, 你造成物理攻击的同时也会受到一定比例的物理伤害. "
+    "description": "你被诅咒了, 你造成物理攻击的同时也会受到一定比例的物理伤害. "
   },
   "curse_enfeeble": {
     "name": "衰弱",
@@ -215,8 +211,7 @@
   },
   "curse_assassins_mark": {
     "name": "暗影印记",
-    "description":
-      "你被诅咒了, 将会更容易被暴击, 受到更多暴击伤害, 被击败时为敌人回复生命与魔力并可能为其提供暴击球. "
+    "description": "你被诅咒了, 将会更容易被暴击, 受到更多暴击伤害, 被击败时为敌人回复生命与魔力并可能为其提供暴击球. "
   },
   "curse_projectile_weakness": {
     "name": "投射物要害",
@@ -224,18 +219,15 @@
   },
   "curse_vulnerability": {
     "name": "脆弱",
-    "description":
-      "你被诅咒了, 你将受到更多的物理伤害, 你受到的攻击有机会造成你瘫痪或流血. "
+    "description": "你被诅咒了, 你将受到更多的物理伤害, 你受到的攻击有机会造成你瘫痪或流血. "
   },
   "curse_poachers_mark": {
     "name": "盗猎者印记",
-    "description":
-      "你被诅咒了, 你的闪避值降低, 敌人击中你时获得生命与魔力, 被击败时为敌人回复额外药剂充能并可能为其提供狂怒球. "
+    "description": "你被诅咒了, 你的闪避值降低, 敌人击中你时获得生命与魔力, 被击败时为敌人回复额外药剂充能并可能为其提供狂怒球. "
   },
   "curse_newpunishment": {
     "name": "新惩戒",
-    "description":
-      "你被诅咒了, 你的近战攻击给予敌人一个增益效果, 使它们造成更多进战伤害和攻击速度. "
+    "description": "你被诅咒了, 你的近战攻击给予敌人一个增益效果, 使它们造成更多进战伤害和攻击速度. "
   },
   "CarlsTestCheat": { "name": "平衡", "description": "测试" },
   "monster_aura_physical_thorns": {
@@ -415,8 +407,7 @@
   "block_test": { "name": "格挡测试", "description": "我要挡十个! " },
   "bleeding": {
     "name": "流血",
-    "description":
-      "你正在流血, 同时受到持续的物理伤害. 移动时将会受到额外的伤害. "
+    "description": "你正在流血, 同时受到持续的物理伤害. 移动时将会受到额外的伤害. "
   },
   "bleeding_moving": { "name": "", "description": "" },
   "player_aura_armour": { "name": "坚定光环", "description": "获得额外护甲" },
@@ -463,8 +454,7 @@
   },
   "power_shot_hit": {
     "name": "被力量抽取击中",
-    "description":
-      "如果你在被力量抽取击中的情况下死亡, 你将会产生一个暴击能量球"
+    "description": "如果你在被力量抽取击中的情况下死亡, 你将会产生一个暴击能量球"
   },
   "player_aura_mana_regen": {
     "name": "清晰光环",
@@ -616,8 +606,7 @@
   "flask_immune_to_damage": { "name": "免疫", "description": "你对伤害免疫" },
   "unique_flask_divination_distillate": {
     "name": "淬炼占卜",
-    "description":
-      "获得额外物品数量与稀有度增幅, 增加所有元素抗性上限及视野范围. "
+    "description": "获得额外物品数量与稀有度增幅, 增加所有元素抗性上限及视野范围. "
   },
   "onslaught": {
     "name": "猛攻",
@@ -693,8 +682,7 @@
   },
   "unique_flask_tears_of_the_dybbuk_prince": {
     "name": "戴伯王子之泪",
-    "description":
-      "对恶魔生物造成额外的伤害, 同时恶魔生物对你造成的伤害将会减少. "
+    "description": "对恶魔生物造成额外的伤害, 同时恶魔生物对你造成的伤害将会减少. "
   },
   "movement_speed_buff": {
     "name": "跑的快! ",
@@ -714,8 +702,7 @@
   },
   "corrupted_blood_rain": {
     "name": "腐化之血雨",
-    "description":
-      "你正被血雨攻击而流血并同时受到物理伤害 － 快逃到安全的区域! "
+    "description": "你正被血雨攻击而流血并同时受到物理伤害 － 快逃到安全的区域! "
   },
   "shrine_acceleration": {
     "name": "迅速神殿",
@@ -779,8 +766,7 @@
   "tower_demon_explode": { "name": "", "description": "" },
   "unique_flask_blood_of_the_karui": {
     "name": "卡鲁族之血",
-    "description":
-      "在药剂效果时间内你将无法回复生命, 但效果结束后将会回满生命. "
+    "description": "在药剂效果时间内你将无法回复生命, 但效果结束后将会回满生命. "
   },
   "unique_flask_laviangas_cup": {
     "name": "拉维安加的圣杯",
@@ -815,8 +801,7 @@
   "soul_eater_aura": { "name": "灵魂吞食", "description": "灵魂吞食" },
   "soul_eater": {
     "name": "灵魂吞食",
-    "description":
-      "你获得额外攻击, 施法速度, 体型获得强化, 并且减少受到的物理, 火焰, 冰霜, 闪电伤害. "
+    "description": "你获得额外攻击, 施法速度, 体型获得强化, 并且减少受到的物理, 火焰, 冰霜, 闪电伤害. "
   },
   "frostwall_epk": { "name": "", "description": "" },
   "nemesis_stealth_mode": { "name": "", "description": "" },
@@ -951,8 +936,7 @@
   "heal": { "name": "", "description": "" },
   "herald_of_ash": {
     "name": "灰烬之捷",
-    "description":
-      "你造成额外火焰伤害, 并在击败敌人时将溢出的伤害以点燃的方式扩散给附近的敌人"
+    "description": "你造成额外火焰伤害, 并在击败敌人时将溢出的伤害以点燃的方式扩散给附近的敌人"
   },
   "herald_of_ice": {
     "name": "寒冰之捷",
@@ -960,8 +944,7 @@
   },
   "herald_of_thunder": {
     "name": "闪电之捷",
-    "description":
-      "你造成额外闪电伤害, 并在击败感电状态的敌人时会呼唤一道雷霆降临. "
+    "description": "你造成额外闪电伤害, 并在击败感电状态的敌人时会呼唤一道雷霆降临. "
   },
   "herald_of_thunder_active": { "name": "", "description": "" },
   "cannot_be_damaged": { "name": "伤害免疫", "description": "免疫所有伤害" },
@@ -1051,8 +1034,7 @@
   },
   "unique_flask_taste_of_hate": {
     "name": "酷寒憎恨",
-    "description":
-      "造成额外冰霜伤害, 同时自身受到依据物理伤害比例的冰霜伤害. 有几率不被冰冻及冰缓"
+    "description": "造成额外冰霜伤害, 同时自身受到依据物理伤害比例的冰霜伤害. 有几率不被冰冻及冰缓"
   },
   "torment_embezzler": {
     "name": "凝滞之息",
@@ -1121,8 +1103,7 @@
   },
   "increased_item_rarity_aura": {
     "name": "存在王者之刃",
-    "description":
-      "附近有友军使用王者之刃时, 你的法术获得终结效果和增加物品稀有度. "
+    "description": "附近有友军使用王者之刃时, 你的法术获得终结效果和增加物品稀有度. "
   },
   "piety_fire_form_stacking_damage_taken": {
     "name": "派蒂之怒",
@@ -1142,8 +1123,7 @@
   "totem_placement_buff": { "name": "", "description": "" },
   "new_arctic_armour": {
     "name": "极地装甲",
-    "description":
-      "击中敌人时造成冰缓. 移动时造成冰结地面. 当静止不动时减少受到的物理及火焰伤害. "
+    "description": "击中敌人时造成冰缓. 移动时造成冰结地面. 当静止不动时减少受到的物理及火焰伤害. "
   },
   "new_arctic_armour_stationary": { "name": "", "description": "" },
   "unique_flask_lions_roar": {
@@ -1159,8 +1139,7 @@
   "unique_flask_es_regen": { "name": "闪耀精华", "description": "" },
   "blood_rage_xandro": {
     "name": "鲜血狂怒",
-    "description":
-      "持续消耗生命, 生命偷取, 增加攻击速度. 每击败一个敌人获得一个狂怒能量球. "
+    "description": "持续消耗生命, 生命偷取, 增加攻击速度. 每击败一个敌人获得一个狂怒能量球. "
   },
   "malachai_invulnerable": { "name": "伤害免疫", "description": "" },
   "piety_ally_beam": {
@@ -1200,18 +1179,15 @@
   },
   "fire_damage_storm": {
     "name": "滚溢风暴",
-    "description":
-      "你的部分物理伤害转换为火焰伤害, 你的攻击必定点燃敌人, 并使你的火焰伤害增加. "
+    "description": "你的部分物理伤害转换为火焰伤害, 你的攻击必定点燃敌人, 并使你的火焰伤害增加. "
   },
   "cold_damage_storm": {
     "name": "颤抖风暴",
-    "description":
-      "你的部分物理伤害转换为冰霜伤害, 你的攻击必定冰冻敌人, 并使你的冰霜伤害增加. "
+    "description": "你的部分物理伤害转换为冰霜伤害, 你的攻击必定冰冻敌人, 并使你的冰霜伤害增加. "
   },
   "lightning_damage_storm": {
     "name": "激昂风暴",
-    "description":
-      "你的部分物理伤害转换为闪电伤害, 你的攻击必定感电敌人, 并使你的闪电伤害增加. "
+    "description": "你的部分物理伤害转换为闪电伤害, 你的攻击必定感电敌人, 并使你的闪电伤害增加. "
   },
   "smoke_trail_storm": {
     "name": "环绕风暴",
@@ -1239,8 +1215,7 @@
   },
   "corrupted_drops_storm": {
     "name": "腐化风暴",
-    "description":
-      "你找到的物品皆已腐化. 身上有此增益效果的敌人掉落已腐化物品. "
+    "description": "你找到的物品皆已腐化. 身上有此增益效果的敌人掉落已腐化物品. "
   },
   "drop_as_sell_price_storm": {
     "name": "转化风暴",
@@ -1256,13 +1231,11 @@
   },
   "arcane_storm": {
     "name": "秘能风暴",
-    "description":
-      "你获得额外的火焰, 冰霜, 闪电伤害和施法速度. 每次施法将在 1 秒内回复 10 生命值. "
+    "description": "你获得额外的火焰, 冰霜, 闪电伤害和施法速度. 每次施法将在 1 秒内回复 10 生命值. "
   },
   "status_immunity_storm": {
     "name": "抗性风暴",
-    "description":
-      "你无法被冰缓, 冰冻, 点燃, 或感电. 你获得额外的元素抗性以及元素抗性上限. "
+    "description": "你无法被冰缓, 冰冻, 点燃, 或感电. 你获得额外的元素抗性以及元素抗性上限. "
   },
   "ground_spore_damage": { "name": "玛拉凯孢子", "description": "" },
   "flask_bonus_item_rarity": { "name": "增加物品稀有度", "description": "" },
@@ -1273,8 +1246,7 @@
   },
   "new_phase_run": {
     "name": "暗影迷踪",
-    "description":
-      "你正在相位转移, 你能穿过敌人, 增加移动速度, 较不容易被怪物看见, 并且造成更多近战伤害. "
+    "description": "你正在相位转移, 你能穿过敌人, 增加移动速度, 较不容易被怪物看见, 并且造成更多近战伤害. "
   },
   "new_phase_run_damage": {
     "name": "暗影迷踪伤害",
@@ -1379,8 +1351,7 @@
   "offering_of_judgement_counter": { "name": "", "description": "" },
   "her_blessing": {
     "name": "女神的祝福",
-    "description":
-      "你得到女神的祝福, 每秒钟受到等同你 33% 最大生命以及最大能量护盾的火焰伤害. "
+    "description": "你得到女神的祝福, 每秒钟受到等同你 33% 最大生命以及最大能量护盾的火焰伤害. "
   },
   "maim": { "name": "瘫痪", "description": "你被瘫痪而移动速度降低. " },
   "lightning_flask": {
@@ -1504,13 +1475,11 @@
   },
   "grasping_ornaments_slow_aura": {
     "name": "迟缓束缚",
-    "description":
-      "你处于迟缓束缚的范围内, 你的攻击速度, 移动速度和施法速度都降低了"
+    "description": "你处于迟缓束缚的范围内, 你的攻击速度, 移动速度和施法速度都降低了"
   },
   "grasping_tentacles_slow_aura": {
     "name": "迟缓之触",
-    "description":
-      "你处于迟缓之触的范围内, 你的攻击速度, 移动速度和施法速度都降低了"
+    "description": "你处于迟缓之触的范围内, 你的攻击速度, 移动速度和施法速度都降低了"
   },
   "labyrinth_boss_grace": { "name": "", "description": "" },
   "izaro_summon_lieutenant_delay": { "name": "", "description": "" },
@@ -1522,8 +1491,7 @@
   "mine_detonation": { "name": "升华效果 (隐形)", "description": "" },
   "augry_of_penitence": {
     "name": "忏悔之兆",
-    "description":
-      "你所造成的火焰, 冰霜, 闪电伤害降低了, 且受到的火焰, 冰霜, 闪电伤害增加了. "
+    "description": "你所造成的火焰, 冰霜, 闪电伤害降低了, 且受到的火焰, 冰霜, 闪电伤害增加了. "
   },
   "labyrinth_power_symbol_shield": { "name": "WIP", "description": "" },
   "awaken_gargoyle": { "name": "WIP", "description": "" },
@@ -1783,8 +1751,7 @@
   },
   "totem_aura_chieftain": {
     "name": "酋长图腾光环",
-    "description":
-      "你在酋长的图腾周围被降低了伤害, 并且增加受到的物理和火焰伤害. "
+    "description": "你在酋长的图腾周围被降低了伤害, 并且增加受到的物理和火焰伤害. "
   },
   "guardian_share_charges_with_party_members_in_aura": {
     "name": "升华效果 (隐形)",
@@ -2006,8 +1973,7 @@
   },
   "fire_beam_damage_stacks": {
     "name": "灼热光线",
-    "description":
-      "你正在燃烧. 受到灼热光线附带的持续火焰伤害. 你的火焰抗性降低."
+    "description": "你正在燃烧. 受到灼热光线附带的持续火焰伤害. 你的火焰抗性降低."
   },
   "brain_scrambler_shock_effects": { "name": "神志干扰", "description": "" },
   "razor_unique_increased_burning_damage": {
@@ -2045,8 +2011,7 @@
   "aura_movement_speed_for_spiders": { "name": "", "description": "" },
   "covered_in_spiders": {
     "name": "爬满蜘蛛",
-    "description":
-      "你正被蜘蛛包围! 快烧光他们! 你现在将移动更迅速但是攻击和施法速度被降低, 并且伤害减少."
+    "description": "你正被蜘蛛包围! 快烧光他们! 你现在将移动更迅速但是攻击和施法速度被降低, 并且伤害减少."
   },
   "remove_covered_in_spiders": {
     "name": "火烧",
@@ -2132,8 +2097,7 @@
   },
   "tencent_tas_lock": {
     "name": "安全保护状态",
-    "description":
-      "您正处于60秒安全保护时间或安全状态下, 暂时无法进行丢弃, 出售等敏感操作, 请等待60秒或解锁后尝试."
+    "description": "您正处于60秒安全保护时间或安全状态下, 暂时无法进行丢弃, 出售等敏感操作, 请等待60秒或解锁后尝试."
   },
   "blizzard_enemy": {
     "name": "暴风雪",
@@ -2400,8 +2364,7 @@
   },
   "unique_flask_gorgon_poison": {
     "name": "克拉里多之名",
-    "description":
-      "你正在受到混沌伤害，并处于完美痛苦状态。你有几率使敌人中毒并增加其中毒持续时间。你的暴击不会造成暴击伤害加成。"
+    "description": "你正在受到混沌伤害，并处于完美痛苦状态。你有几率使敌人中毒并增加其中毒持续时间。你的暴击不会造成暴击伤害加成。"
   },
   "spectral_spinning_weapon": { "name": "", "description": "" },
   "unique_flask_shakari_increased_speed": {
@@ -2418,33 +2381,27 @@
   "minion_has_killed_enemy_recently": { "name": "", "description": "" },
   "aegis_fire_buff": {
     "name": "烈焰守护",
-    "description":
-      "被火焰伤害击中时先消耗烈焰守护，之后才消耗生命或能量护盾。该守护在一定时间未受到火焰伤害后会再次恢复满值。"
+    "description": "被火焰伤害击中时先消耗烈焰守护，之后才消耗生命或能量护盾。该守护在一定时间未受到火焰伤害后会再次恢复满值。"
   },
   "aegis_cold_buff": {
     "name": "凝冰守护",
-    "description":
-      "被冰霜伤害击中时先消耗凝冰守护，之后才消耗生命或能量护盾。该守护在一定时间未受到冰霜伤害后会再次恢复满值。"
+    "description": "被冰霜伤害击中时先消耗凝冰守护，之后才消耗生命或能量护盾。该守护在一定时间未受到冰霜伤害后会再次恢复满值。"
   },
   "aegis_elemental_buff": {
     "name": "元素守护",
-    "description":
-      "被元素伤害击中时先消耗元素守护，之后才消耗生命或能量护盾。该守护在一定时间未受到元素伤害后会再次恢复满值。"
+    "description": "被元素伤害击中时先消耗元素守护，之后才消耗生命或能量护盾。该守护在一定时间未受到元素伤害后会再次恢复满值。"
   },
   "aegis_fire_depleted": {
     "name": "烈焰守护",
-    "description":
-      "该守护已被消耗光，一段时间内未受到火焰伤害将再次充满该守护。"
+    "description": "该守护已被消耗光，一段时间内未受到火焰伤害将再次充满该守护。"
   },
   "aegis_cold_depleted": {
     "name": "凝冰守护",
-    "description":
-      "该守护已被消耗光，一段时间内未受到冰霜伤害将再次充满该守护。"
+    "description": "该守护已被消耗光，一段时间内未受到冰霜伤害将再次充满该守护。"
   },
   "aegis_elemental_depleted": {
     "name": "元素守护",
-    "description":
-      "该守护已被消耗光，一段时间内未受到元素伤害将再次充满该守护。"
+    "description": "该守护已被消耗光，一段时间内未受到元素伤害将再次充满该守护。"
   },
   "aegis_fire_persist_value": { "name": "", "description": "" },
   "aegis_cold_persist_value": { "name": "", "description": "" },
@@ -2463,8 +2420,7 @@
   },
   "storm_barrier_support": {
     "name": "风暴屏障",
-    "description":
-      "你正在持续吟唱并受到风暴屏障的保护，被击中时受到的闪电和物理伤害减少。"
+    "description": "你正在持续吟唱并受到风暴屏障的保护，被击中时受到的闪电和物理伤害减少。"
   },
   "critical_strike_chance_on_mana_spent": { "name": "", "description": "" },
   "critical_strike_chance_unique": {
@@ -2473,8 +2429,7 @@
   },
   "her_embrace_unique": {
     "name": "女神之拥",
-    "description":
-      "无法被晕眩\n获得等同剑物理伤害123%的额外火焰伤害\n不受燃烧地面影响\n免疫冰冻，冰缓和点燃\n增加 20% 攻击，施法和移动速度"
+    "description": "无法被晕眩\n获得等同剑物理伤害123%的额外火焰伤害\n不受燃烧地面影响\n免疫冰冻，冰缓和点燃\n增加 20% 攻击，施法和移动速度"
   },
   "grasping_vines_aura": {
     "name": "缓速藤蔓",
@@ -2568,8 +2523,7 @@
   "disable_rarity_epk": { "name": "", "description": "" },
   "curse_chaos_weakness": {
     "name": "绝望",
-    "description":
-      "你被诅咒了，你的混沌抗性降低，将受到更多的持续伤害，被击中时将受到额外混沌伤害。"
+    "description": "你被诅咒了，你的混沌抗性降低，将受到更多的持续伤害，被击中时将受到额外混沌伤害。"
   },
   "mirage_archer_visual_buff": { "name": "", "description": "" },
   "shade_form": {
