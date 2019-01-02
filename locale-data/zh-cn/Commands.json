@@ -65,9 +65,6 @@
     "description": "/观战 （/spectate）来观察正在进行玩家对战中的角色. \r\n使用 /离开观战（/town）来离开观战模式. "
   },
   "SpectatePvPReturn": { "description": "" },
-  "AbandonDaily": {
-    "description": "/放弃每日（/abandon_daily）将会关闭位于你藏身处中正在进行每日任务的传送门. "
-  },
   "SetGlobalChatChannel": {
     "description": "/global X 将聊天频道切换至指定分流 X . "
   },
@@ -80,5 +77,10 @@
   "WarpToHideout": { "description": "" },
   "ResetExperiencePerHour": {
     "description": "/reset_xp 重置的的每小时获得经验计算. "
+  },
+  "WarpToMenagerie": { "description": "" },
+  "WarpToDelveMineHub": { "description": "" },
+  "SaveHideout": {
+    "description": "/save_hideout 保存当前藏身处的布局，该文件日后可读取或分享。"
   }
 }

@@ -116,38 +116,58 @@
   },
   "MapExtraHaku": {
     "name": "地方的大师需要支持",
-    "predictiontext": "哈库会出现并且给于双倍的友情点",
-    "flavourtext": "南方之风捎来讯息, 钢铁大师正寻求协助. "
+    "predictiontext": "你需要找到伊恩哈尔，并完成他的任务",
+    "flavourtext": "预言昭示了毁灭，一位生存大师需要帮助。"
   },
   "MapExtraTora": {
     "name": "地方的大师需要支持",
-    "predictiontext": "托拉会出现并且给于双倍的友情点",
-    "flavourtext": "野兽和血液的气味, 狩猎大师正寻求协助. "
+    "predictiontext": "你需要找到伊恩哈尔，并完成他的任务",
+    "flavourtext": "预言昭示了毁灭，一位生存大师需要帮助。"
   },
   "MapExtraCatarina": {
     "name": "地方的大师需要支持",
-    "predictiontext": "卡塔莉娜会出现并且给于双倍的友情点",
-    "flavourtext": "守护着驱体、骸骨和魔法, 死灵大师正寻求协助. "
+    "predictiontext": "你需要找到阿尔瓦，并完成她的任务",
+    "flavourtext": "视而不见，唯有金子，一位财宝猎人大师需要帮助。"
   },
   "MapExtraVagan": {
     "name": "地方的大师需要支持",
-    "predictiontext": "瓦甘会出现并且给于双倍的友情点",
-    "flavourtext": "以战斗锻造, 以傲慢铸造, 武器大师正寻求协助. "
+    "predictiontext": "你需要找到阿尔瓦，并完成她的任务",
+    "flavourtext": "视而不见，唯有金子，一位财宝猎人大师需要帮助。"
   },
   "MapExtraElreon": {
     "name": "地方的大师需要支持",
-    "predictiontext": "艾尔雷恩会出现并且给于双倍的友情点",
-    "flavourtext": "被圣光遗忘, 他增经许下诺言要守护的圣光, 祈祷大师正寻求协助. "
+    "predictiontext": "你需要找到尼克，并完成他的任务",
+    "flavourtext": "在无尽的黑暗中无尽地挖掘，一位矿工大师需要帮助。"
   },
   "MapExtraVorici": {
     "name": "地方的大师需要支持",
-    "predictiontext": "瓦里西会出现并且给于双倍的友情点",
-    "flavourtext": "将生命转为死亡, 死亡转为艺术, 黑暗大师正寻求协助. "
+    "predictiontext": "你需要找到尼克，并完成他的任务",
+    "flavourtext": "在无尽的黑暗中无尽地挖掘，一位矿工大师需要帮助。"
   },
   "MapExtraZana": {
     "name": "地方的大师需要支持",
-    "predictiontext": "札娜会出现并且给于双倍的友情点",
-    "flavourtext": "迷失在毒沼之中, 异界的大师正寻求协助. "
+    "predictiontext": "你需要找到札娜，并完成她的任务",
+    "flavourtext": "迷失在梦之瘴，一位众界大师需要帮助"
+  },
+  "MapExtraEinhar": {
+    "name": "地方的大师需要支持",
+    "predictiontext": "你需要找到伊恩哈尔，并完成他的任务",
+    "flavourtext": "预言昭示了毁灭，一位生存大师需要帮助。"
+  },
+  "MapExtraAlva": {
+    "name": "地方的大师需要支持",
+    "predictiontext": "你需要找到阿尔瓦，并完成她的任务",
+    "flavourtext": "视而不见，唯有金子，一位财宝猎人大师需要帮助。"
+  },
+  "MapExtraNiko": {
+    "name": "地方的大师需要支持",
+    "predictiontext": "你需要找到尼克，并完成他的任务",
+    "flavourtext": "在无尽的黑暗中无尽地挖掘，一位矿工大师需要帮助。"
+  },
+  "MapExtraJun": {
+    "name": "地方的大师需要支持",
+    "predictiontext": "你需要找到琼，并完成她的任务",
+    "flavourtext": "追逐着世界的完美平衡，一位影匿大师需要帮助。"
   },
   "MapCorruptedSideArea": {
     "name": "隐藏瓦尔通道",
@@ -306,7 +326,7 @@
   },
   "KillingFidelitasWithStormCloudAddsSpecificMod": {
     "name": "仆人之心",
-    "predictiontext": "你将会装备着暴雨之弦击败费德斯塔斯。 ",
+    "predictiontext": "你将会装备着暴雨之弦击败费德利塔斯。 ",
     "flavourtext": "仆人的牺牲在伟大的灵魂中换起了风暴. "
   },
   "KillingSoulmournWithHrimnorsHymnAddsSpecificMod": {
@@ -596,17 +616,17 @@
   },
   "ThePlaguemaw3": {
     "name": "疫病大嘴兽 III",
-    "predictiontext": "你在击败特定的强大敌人时， 会遭受到疫病大嘴兽的随从突袭。 ",
+    "predictiontext": "你在击败特定的强大敌人时， 会遭受到疫病大嘴兽的随从伏击。 ",
     "flavourtext": "疫病大嘴兽的带着闪耀的微笑看着你, 等待着送出暗影的时机. "
   },
   "ThePlaguemaw4": {
     "name": "疫病大嘴兽 IV",
-    "predictiontext": "你将会在皇家花园遭受到疫病大嘴兽的随从突袭。 ",
-    "flavourtext": "绿色迷宫, 疫病大嘴兽设下以宝藏为诱饵的陷阱. "
+    "predictiontext": "你会在皇家花园被疫病大嘴兽的追随者伏击。",
+    "flavourtext": "你会在皇家花园、花园、奇术之庭或密林果园被疫病大嘴兽的追随者伏击。"
   },
   "ThePlaguemaw5": {
     "name": "疫病大嘴兽 V",
-    "predictiontext": "你将会从水晶矿脉或冰冷通道异界地图进入疫病大嘴兽之室。 ",
+    "predictiontext": "你会进入水晶矿脉的疫病大嘴兽巢穴。",
     "flavourtext": "以水晶刻蚀成之房间是疫病大嘴兽的家. 他等待着你. "
   },
   "PathOfTheThaumaturgist1": {
@@ -616,7 +636,7 @@
   },
   "PathOfTheThaumaturgist2": {
     "name": "奇术史 II",
-    "predictiontext": "你将会在西部密林阅读德瑞的宣告。 ",
+    "predictiontext": "你将会在第二章的西部密林阅读德瑞的宣告。 ",
     "flavourtext": "无舌的女巫之语透过石头传递给绝望的跟随者. "
   },
   "PathOfTheThaumaturgist3": {
@@ -1183,5 +1203,180 @@
     "name": "占卜师的收藏",
     "predictiontext": "你将会在异界地图中找到一个内含命运卡的宝箱。 ",
     "flavourtext": "梦中的搜寻者找到被占卜师遗忘的. "
+  },
+  "IcetombFated": {
+    "name": "光之终点",
+    "predictiontext": "你将装备着冰息，击败惊海之王索亚格斯。",
+    "flavourtext": "冰封的陵寝封存着国王的尸身，俯视着他的造物之岛。"
+  },
+  "WondertrapFated": {
+    "name": "贪婪者的讽刺",
+    "predictiontext": "你将装备着回光之迹，击败宝藏守护者。",
+    "flavourtext": "宝库中暗藏贪婪者的陷阱，而核心之处会漾起奇迹之光。"
+  },
+  "BriskwrapFated": {
+    "name": "最后一个野人",
+    "predictiontext": "你将装备着荒途，击败白刃宗师。",
+    "flavourtext": "宗师的利刃砸向地面，他的尸骸也随之落下。野人的血脉从此断绝。"
+  },
+  "SundanceFated": {
+    "name": "烈日惩罚",
+    "predictiontext": "你将装备着日耀，击败日耀守卫者-黎明。",
+    "flavourtext": "死亡的舞蹈从黎明直至烈日当空，怨毒的日光肆意地燃烧。"
+  },
+  "WindscreamFated": {
+    "name": "暗语者的尖哮",
+    "predictiontext": "你将装备着恶风足迹，击败污浊者德瑞。",
+    "flavourtext": "逝去的躯体依然还在，夺命的尖叫穿过了坟墓，带来永远的沉默。"
+  },
+  "DusktoeFated": {
+    "name": "暮色之痛",
+    "predictiontext": "你将装备着迎暮，击败审判者马雷格罗。",
+    "flavourtext": "在野兽之腹，审判者追逐着将熄之光。"
+  },
+  "MeginordsViseFated": {
+    "name": "高塔之陨",
+    "predictiontext": "你将装备着梅吉诺德的巨力腕甲，击败巨古托尔。",
+    "flavourtext": "上古高塔耸立至今，但一只巨手将其碎为瓦砾。"
+  },
+  "DoedresTenureFated": {
+    "name": "邪灵女巫",
+    "predictiontext": "你将装备着德瑞的精神手套，击败嗜血猩红。",
+    "flavourtext": "当饮血之人遇到她的创造者，死寂和黑暗便滋生出了邪恶。"
+  },
+  "HeatshiverFated": {
+    "name": "冰与火的视界",
+    "predictiontext": "你将装备着寒焰，击败桑特。",
+    "flavourtext": "在河流汇入海洋之处，在烈焰遭遇冬寒之处，在使人寒毛倒竖的鏖战之处。"
+  },
+  "TimeclaspFated": {
+    "name": "时空裂隙",
+    "predictiontext": "你将装备着时光之握，击败裂隙行者。",
+    "flavourtext": "裂隙洞开，时空扭曲。"
+  },
+  "AtzirisMirrorFated": {
+    "name": "女王的牺牲",
+    "predictiontext": "你将装备着阿兹里之镜，击败诱人的深渊的瓦尔女王阿兹里。",
+    "flavourtext": "上古的女王凝视着她的倒影，最终诅咒得以化解。"
+  },
+  "QuecholliFated": {
+    "name": "帝王之陨",
+    "predictiontext": "你将装备着重击之锤，击败瓦尔之影。",
+    "flavourtext": "瓦尔的黑暗机械曾是他们最伟大的辉煌，而毁灭则是命运的另一种诠释。"
+  },
+  "FencoilFated": {
+    "name": "受困象牙塔",
+    "predictiontext": "你将装备着绿藤，击败大将卡莉嘉。",
+    "flavourtext": "她的臣子们在闪耀的权杖中沦陷，但她也陷入了自己的陷阱。"
+  },
+  "TheStormheartFated": {
+    "name": "风暴之尖",
+    "predictiontext": "你将装备着风暴之眼，击败高塔波波弱。",
+    "flavourtext": "冰冷的海风掠过尖利的礁石，有如你死我活的争斗。"
+  },
+  "FoxshadeFated": {
+    "name": "黑暗本能",
+    "predictiontext": "你将装备着狐毛铠，击败暗影织网者阿拉卡力。",
+    "flavourtext": "幸运眷顾，狐狸在漆黑中猎到了蜘蛛。"
+  },
+  "AsenathsMarkFated": {
+    "name": "丝克玛之歌",
+    "predictiontext": "你将装备着安赛娜丝的迅敏之冠，击败风暴女神 格鲁坎。",
+    "flavourtext": "丝克玛的低语抵御着狂风，没留下任何痕迹。"
+  },
+  "HonourhomeFated": {
+    "name": "荣耀之锢",
+    "predictiontext": "你将装备着私欲的光辉，击败食魂者。",
+    "flavourtext": "一个孤独的灵魂逃脱了食魂者引以为傲的禁锢。"
+  },
+  "MalachaisSimulaFated": {
+    "name": "梦魇苏醒",
+    "predictiontext": "你将装备着玛拉凯的祭具，击败食魂者。",
+    "flavourtext": "食魂者饱尝了最后一餐，随后无魂者就此苏醒。"
+  },
+  "SidhebreathFated": {
+    "name": "天使痛击",
+    "predictiontext": "你将装备着魔灵之符，击败首席操灵者希西克。",
+    "flavourtext": "当黑暗散去，光明终将带来脱胎换骨的转变。"
+  },
+  "TheIgnomonFated": {
+    "name": "盲信",
+    "predictiontext": "你将装备着烈阳徽记，击败巴索尔，纯净之光。",
+    "flavourtext": "光明与黑暗的碰撞之后，信仰变得唯一并盲从。"
+  },
+  "TheMagnateFated1": {
+    "name": "北方的精神支柱",
+    "predictiontext": "你将装备着坚毅之环，击败永恒仆从赫克特.提图瑟。",
+    "flavourtext": "在墓地里，他的身体被打倒了，而一个伟大的灵魂却诞生了。"
+  },
+  "TheMagnateFated2": {
+    "name": "北方的伟大领袖",
+    "predictiontext": "你将装备着坚毅之环，击败巨石牛魔像。",
+    "flavourtext": "山丘上的巨石被打碎了，为伟大领袖的人民开辟了道路。"
+  },
+  "BloodboilFated": {
+    "name": "冷血狂怒",
+    "predictiontext": "你将装备着沸血，击败冻灵。",
+    "flavourtext": "寒冬编织着食人族的冷血狂怒，直至他的血液沸溢而出。"
+  },
+  "HyrrisBiteFated": {
+    "name": "卑贱之死",
+    "predictiontext": "你将装备着西里的嗜血之矢，击败卡鲁长者。",
+    "flavourtext": "国王卑贱的侄女决然地自戕而死。"
+  },
+  "DreadarcFated": {
+    "name": "烈焰之怖",
+    "predictiontext": "你将装备着恐惧之镰，击败天雷之使派蒂。",
+    "flavourtext": "天雷之使终于迎来了她的恐惧和湮灭；她的天穹已然圆满。"
+  },
+  "GoredrillFated": {
+    "name": "猩红之色",
+    "predictiontext": "你将装备着血凿，击败瓦瑟瑞斯。",
+    "flavourtext": "废墟中藏有一位用猩红墨水涂抹石头的艺术家。"
+  },
+  "GeofrisBaptismFated": {
+    "name": "黑暗狂热",
+    "predictiontext": "你将装备着吉尔菲的净罪之锤，击败漆黑祈者丽塔纽斯。",
+    "flavourtext": "漆黑祈者在大主教闪光的热忱面前黯然消逝。"
+  },
+  "CameriasMaulFated": {
+    "name": "冷酷的贪婪",
+    "predictiontext": "你将装备着卡美利亚之锤，击败冬之碎片。",
+    "flavourtext": "贪婪会让人心变得和冬天一样寒冷。"
+  },
+  "RedbeakFated": {
+    "name": "恐怖的邪喙鸟",
+    "predictiontext": "你将装备着赤红短刃，击败冥喙。",
+    "flavourtext": "邪喙鸟的怒火积聚、翻腾；血红的尖喙透着令人胆寒的恐怖。"
+  },
+  "TheDancingDervishFated": {
+    "name": "钢铁之舞",
+    "predictiontext": "你将装备着禅意苦行僧，击败钢铁之魂。",
+    "flavourtext": "钢铁的灵魂粉碎了，一枚旋转的碎片跳跃着与永恒共舞。"
+  },
+  "EclipseSolarisFated": {
+    "name": "蔽目之光",
+    "predictiontext": "你将装备着宇蚀，击败空之边际乔瑞斯。",
+    "flavourtext": "光芒总在一处消退，又在另一处燃起，遮蔽着那些接近者的眼睛。"
+  },
+  "IronHeartFated": {
+    "name": "身经百战",
+    "predictiontext": "你会在持有钢铁之心时击败暴君。",
+    "flavourtext": "渴望战斗的战士遭遇了暴君。实力悬殊、智慧不敌；他只能使用理论来挑战敌人。"
+  },
+  "ChoberChaberFated": {
+    "name": "信仰恢复",
+    "predictiontext": "你会在持有忠诚之锤的时候击败托尔曼。",
+    "flavourtext": "失落的爱人回来了，但信仰让他不再效忠。"
+  },
+  "MatuaTupunaFated": {
+    "name": "导师",
+    "predictiontext": "你会在持有远祖之颅的时候击败纯净之光。",
+    "flavourtext": "一个人倒下了，但会有另一个站起来领导群众。"
+  },
+  "GeofrisCrestFated": {
+    "name": "主教的遗产",
+    "predictiontext": "你会在持有吉尔菲的荣光的时候击败苦痛主教。",
+    "flavourtext": "戴在主教头上，花环就会变成王冠。"
   }
 }
