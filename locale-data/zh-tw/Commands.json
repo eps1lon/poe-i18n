@@ -59,13 +59,8 @@
   },
   "DoNotDisturb2": { "description": "" },
   "ExitToCharacterSelection": { "description": "" },
-  "SpectatePvP": {
-    "description": "/觀戰 （/spectate）來觀察正在進行玩家對戰中的角色。\r\n使用 /離開觀戰（/town）來離開觀戰模式。"
-  },
+  "SpectatePvP": { "description": "" },
   "SpectatePvPReturn": { "description": "" },
-  "AbandonDaily": {
-    "description": "/放棄每日（/abandon_daily）將會關閉位於你藏身處中正在進行每日任務的傳送門。"
-  },
   "SetGlobalChatChannel": {
     "description": "/global X 將聊天頻道切換至指定分流 X 。"
   },
@@ -78,5 +73,10 @@
   "WarpToHideout": { "description": "" },
   "ResetExperiencePerHour": {
     "description": "/reset_xp 重置的的每小時獲得經驗計算。"
+  },
+  "WarpToMenagerie": { "description": "" },
+  "WarpToDelveMineHub": { "description": "" },
+  "SaveHideout": {
+    "description": "/save_hideout 保存目前藏身處的版面至資料夾中，以便之後讀檔或分享。"
   }
 }

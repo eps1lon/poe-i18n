@@ -70,7 +70,7 @@
     "flavourtext": "You shouldn't be seeing this!"
   },
   "HillockDropsTheAnvil": {
-    "name": "鐵匠",
+    "name": "惡靈鐵匠",
     "predictiontext": "你將會擊殺西拉克，他會掉落一個強大的物品。",
     "flavourtext": "很久以前，一位金屬大師，現在是恐懼的化身。但他留下最棒的道具。"
   },
@@ -116,38 +116,58 @@
   },
   "MapExtraHaku": {
     "name": "地方的大師需要支援",
-    "predictiontext": "你會遇見哈庫並完成他的任務。他會給予你額外的回報。",
-    "flavourtext": "南方之風捎來訊息，鋼鐵大師正尋求協助。"
+    "predictiontext": "你會遇見埃哈並完成他的任務。",
+    "flavourtext": "預測即將來臨的災難，倖存大師需要你的幫助。"
   },
   "MapExtraTora": {
     "name": "地方的大師需要支援",
-    "predictiontext": "你會遇見托菈並完成她的任務。她會給予你額外的回報。",
-    "flavourtext": "野獸和血液的氣味，狩獵大師正尋求協助。"
+    "predictiontext": "你會遇見埃哈並完成他的任務。",
+    "flavourtext": "預測即將來臨的災難，倖存大師需要你的幫助。"
   },
   "MapExtraCatarina": {
     "name": "地方的大師需要支援",
-    "predictiontext": "你會遇見卡塔莉娜並完成她的任務。她會給予你額外的回報。",
-    "flavourtext": "守護著驅體、骸骨和魔法，死靈大師正尋求協助。"
+    "predictiontext": "你會遇見艾瓦並完成她的任務。",
+    "flavourtext": "除了黃金外，都不屑一顧，寶藏獵人大師需要你的幫助。"
   },
   "MapExtraVagan": {
     "name": "地方的大師需要支援",
-    "predictiontext": "你會遇見瓦甘並完成他的任務。他會給予你額外的回報。",
-    "flavourtext": "以戰鬥鍛造，以傲慢鑄造，武器大師正尋求協助。"
+    "predictiontext": "你會遇見艾瓦並完成她的任務。",
+    "flavourtext": "除了黃金外，都不屑一顧，寶藏獵人大師需要你的幫助。"
   },
   "MapExtraElreon": {
     "name": "地方的大師需要支援",
-    "predictiontext": "你會遇見艾爾雷恩並完成他的任務。他會給予你額外的回報。",
-    "flavourtext": "被聖光遺忘，他曾經許下諾言要守護的聖光，祈禱大師正尋求協助。"
+    "predictiontext": "你會遇見尼科並完成他的任務。",
+    "flavourtext": "瘋癲的深掘那無止盡的黑暗，礦工工頭需要你的幫助。"
   },
   "MapExtraVorici": {
     "name": "地方的大師需要支援",
-    "predictiontext": "你會遇見瓦里西並完成他的任務。他會給予你額外的回報。",
-    "flavourtext": "將生命轉為死亡，死亡轉為藝術，黑暗大師正尋求協助。"
+    "predictiontext": "你會遇見尼科並完成他的任務。",
+    "flavourtext": "瘋癲的深掘那無止盡的黑暗，礦工工頭需要你的幫助。"
   },
   "MapExtraZana": {
     "name": "地方的大師需要支援",
-    "predictiontext": "你將會遇到札娜並完成她的任務。它將會給予你額外的回報。",
+    "predictiontext": "你將會遇到札娜並完成她的任務。",
     "flavourtext": "迷失在毒沼之中，異界的大師正尋求協助。"
+  },
+  "MapExtraEinhar": {
+    "name": "地方的大師需要支援",
+    "predictiontext": "你會遇見埃哈並完成他的任務。",
+    "flavourtext": "預測即將來臨的災難，倖存大師需要你的幫助。"
+  },
+  "MapExtraAlva": {
+    "name": "地方的大師需要支援",
+    "predictiontext": "你會遇見艾瓦並完成她的任務。",
+    "flavourtext": "除了黃金外，都不屑一顧，寶藏獵人大師需要你的幫助。"
+  },
+  "MapExtraNiko": {
+    "name": "地方的大師需要支援",
+    "predictiontext": "你會遇見尼科並完成他的任務。",
+    "flavourtext": "瘋癲的深掘那無止盡的黑暗，礦工工頭需要你的幫助。"
+  },
+  "MapExtraJun": {
+    "name": "地方的大師需要支援",
+    "predictiontext": "你會遇見瓊恩並完成她的任務。",
+    "flavourtext": "野心澎發地追求那完美平衡的世界，幻隱大師需要你的幫助。"
   },
   "MapCorruptedSideArea": {
     "name": "隱藏瓦爾通道",
@@ -162,7 +182,7 @@
   "MapSpawnRogueExiles": {
     "name": "四騎士",
     "predictiontext": "你將會進入一個有 4 位額外盜賊流亡者的異界地圖。",
-    "flavourtext": "在遙遠的夢境中，4 個身處異鄉的靈魂準被死鬥。"
+    "flavourtext": "在遙遠的夢境中，4 個身處異鄉的靈魂準備死鬥。"
   },
   "RareMonsterKillSpawnsUniqueBloodElementalWithSlainMonstersMods": {
     "name": "崛起血液",
@@ -396,7 +416,7 @@
   },
   "RareDevourerDropsWideswing": {
     "name": "漫延的恐懼",
-    "predictiontext": "你將會找到並且擊殺一個強大的吞噬者，它將掉落一個傳奇物品",
+    "predictiontext": "你將會找到並且擊殺一個強大的吞噬獸，它將掉落一個傳奇物品",
     "flavourtext": "隱形的敵人穿梭於隱形的通道。它可觸及的距離很小，但影響很大。"
   },
   "RareBeardedDevilDropsAxiomPerpetuum": {
@@ -416,7 +436,7 @@
   },
   "RareSinLordDropsStoneOfLazhwar": {
     "name": "罪人之石",
-    "predictiontext": "你將會找到並且擊殺一個強大的罪惡之首，它將掉落一個傳奇物品",
+    "predictiontext": "你將會找到並且擊殺一個強大的罪惡之主，它將掉落一個傳奇物品",
     "flavourtext": "罪惡支首漫遊在空洞的大廳，受到他吟唱之法術的保護。"
   },
   "RareDeathBishopDropsGeofrisBaptism": {
@@ -496,7 +516,7 @@
   },
   "RareKaomsChosenDropsHezemanasBloodlust": {
     "name": "反叛之血",
-    "predictiontext": "你將會在地圖中找到並且擊殺一個強大的岡姆的精兵，它將掉落一個傳奇物品",
+    "predictiontext": "你將會在異界輿圖中找到並且擊殺一個強大的岡姆的精兵，它將掉落一個傳奇物品",
     "flavourtext": "被國王所殺，他們只活在回憶中，但他們對鮮血的渴望存留。"
   },
   "RareUndyingIncineratorDropsSireOfShards": {
@@ -506,7 +526,7 @@
   },
   "RarePockedMinerDropsInfractem": {
     "name": "軀幹破口",
-    "predictiontext": "你將會找到並且擊殺一個強大的瘡痕匠工，它將掉落一個傳奇物品",
+    "predictiontext": "你將會找到並且擊殺一個強大的瘡痕礦工，它將掉落一個傳奇物品",
     "flavourtext": "僵硬的弓箭。碎裂的軀體所持。從深處的洞穴離開。"
   },
   "RareAssaultRibbonDropsTearOfPurity": {
@@ -521,12 +541,12 @@
   },
   "RareCinderElementalDropsMarohiErqi": {
     "name": "火、木、石",
-    "predictiontext": "你將會找到並且擊殺一個強大的熾炎魔像，它將掉落一個傳奇物品",
+    "predictiontext": "你將會在異界輿圖找到並且擊殺一個強大的熾炎魔像，它將掉落一個傳奇物品",
     "flavourtext": "沉重的重量，石像遊蕩在大廳。它永無止境的燃燒著，但重量絲毫無減。"
   },
   "RareChaosSentinelDropsSingularity": {
     "name": "異常光輝",
-    "predictiontext": "你將會找到並且擊殺一個強大的混沌守衛，它將掉落一個傳奇物品",
+    "predictiontext": "你將會在異界輿圖找到並且擊殺一個強大的混沌守衛，它將掉落一個傳奇物品",
     "flavourtext": "活體之石和光芒，在它黑暗的重量下，沒有什麼它無法阻止。"
   },
   "RareGalvanicRibbonDropsWindripper": {
@@ -536,37 +556,37 @@
   },
   "RareUndyingArchivistDropsAstramentis": {
     "name": "遺失於書頁",
-    "predictiontext": "你將會找到並且擊殺一個強大的不朽管理者，它將掉落一個傳奇物品",
+    "predictiontext": "你將會在異界輿圖找到並且擊殺一個強大的不朽管理者，它將掉落一個傳奇物品",
     "flavourtext": "數百年與書本關在一起，連偉大的心智都會扭曲。"
   },
   "RareDrippingDeadDropsRainbowstrides": {
     "name": "死泣",
-    "predictiontext": "你將會找到並且擊殺一個強大的浸水腐屍，它將掉落一個傳奇物品",
+    "predictiontext": "你將會在異界輿圖找到並且擊殺一個強大的浸水腐屍，它將掉落一個傳奇物品",
     "flavourtext": "在泥巴中邁著乾燥的步伐，留下腐敗，它等待著死亡之母的召喚。"
   },
   "RareGutFlayerDropsBinosKitchenKnifeMap": {
     "name": "皮開肉綻",
-    "predictiontext": "你將會找到並且擊殺一個強大的裂臟剝皮刃，它將掉落一個傳奇物品",
+    "predictiontext": "你將會在異界輿圖找到並且擊殺一個強大的裂臟剝皮刃，它將掉落一個傳奇物品",
     "flavourtext": "被剝了皮的變成剝皮者，以尖銳利器剝下每寸肌膚。"
   },
   "RareTunnelerDropsPledgeOfHandsMap": {
     "name": "空洞誓言",
-    "predictiontext": "你將會找到並且擊殺一個強大的隧道工人，它將掉落一個傳奇物品",
+    "predictiontext": "你將會在異界輿圖找到並且擊殺一個強大的隧道工人，它將掉落一個傳奇物品",
     "flavourtext": "在黑暗夢境中盲目抓取，將碎裂身軀化為灰燼。"
   },
   "RareTalonArcherDropsVoltaxicRiftMap": {
     "name": "虛空之喚",
-    "predictiontext": "你將會找到並且擊殺一個強大的深穴射手，它將掉落一個傳奇物品",
+    "predictiontext": "你將會在異界輿圖找到並且擊殺一個強大的射手之爪，它將掉落一個傳奇物品",
     "flavourtext": "作夢的公雞啼叫三聲，雷電來自虛空。"
   },
   "RareMadGladiatorDropsTheBringerOfRainMap": {
     "name": "充血",
-    "predictiontext": "你將會找到並且擊殺一個強大的瘋狂角鬥士，它將掉落一個傳奇物品",
+    "predictiontext": "你將會在異界輿圖找到並且擊殺一個強大的瘋狂角鬥士，它將掉落一個傳奇物品",
     "flavourtext": "血跡染紅了戰士的雙眼，淋在土地。他看見赤紅的夢。"
   },
   "RareBroodingTarantulaDropsRatsNestMap": {
     "name": "巢穴",
-    "predictiontext": "你將會在異界地圖中找到並且擊殺一個強大的劇毒毛蛛，它將掉落一個傳奇物品",
+    "predictiontext": "你將會在異界輿圖中找到並且擊殺一個強大的劇毒毛蛛，它將掉落一個傳奇物品",
     "flavourtext": "鼠輩纏繞於蛛網；在夢境中的巢穴裡成為食物。"
   },
   "SpawnNecromancerAndSkeletonsInArea": {
@@ -701,22 +721,22 @@
   },
   "AnarchysEnd1": {
     "name": "混亂的盡頭 I",
-    "predictiontext": "你將會進入一個異界地圖並殺死 1 個帶著命運卡的盜賊流亡者。",
+    "predictiontext": "你將會進入一個異界輿圖並殺死 1 個帶著命運卡的盜賊流亡者。",
     "flavourtext": "一位費歐普羅斯的囚犯帶著算命師的工具逃往夢境。"
   },
   "AnarchysEnd2": {
     "name": "混亂的盡頭 II",
-    "predictiontext": "你將會進入一個異界地圖並殺死 2 個帶著命運卡的盜賊流亡者。",
+    "predictiontext": "你將會進入一個異界輿圖並殺死 2 個帶著命運卡的盜賊流亡者。",
     "flavourtext": "兩位囚犯帶著算命師的工具獵捕他們夢境中友軍的屍體。"
   },
   "AnarchysEnd3": {
     "name": "混亂的盡頭 III",
-    "predictiontext": "你將會進入一個異界地圖並殺死 4 個帶著命運卡的盜賊流亡者。",
+    "predictiontext": "你將會進入一個異界輿圖並殺死 4 個帶著命運卡的盜賊流亡者。",
     "flavourtext": "四位囚犯，每位都帶著算命師的記號，在夢境中獵捕告發者。"
   },
   "AnarchysEnd4": {
     "name": "混亂的盡頭 IV",
-    "predictiontext": "你將會進入一個異界地圖並殺死 6 個帶著命運卡的盜賊流亡者。",
+    "predictiontext": "你將會進入一個異界輿圖並殺死 6 個帶著命運卡的盜賊流亡者。",
     "flavourtext": "六個囚犯摧毀於夢境中追捕他們的威脅。"
   },
   "CompletingLabyrinthRewardsTwoEnchantmentUses": {
@@ -1001,7 +1021,7 @@
   },
   "AreaHasOnlyStrongboxes": {
     "name": "巨大的寶物",
-    "predictiontext": "你將會進入一個異界地圖，裡面的怪物都靜靜的等待著。打開他們守護的箱子並將他們擊殺。",
+    "predictiontext": "你將會進入一個異界輿圖，裡面的怪物都靜靜的等待著。打開他們守護的箱子並將他們擊殺。",
     "flavourtext": "在遺忘的夢境裡，強大的敵人躲藏在小箱子中，但豐富的寶藏亦同。"
   },
   "AreaIsLikeCorruptedSideArea": {
@@ -1041,7 +1061,7 @@
   },
   "AreaSpawnsRareDevourers": {
     "name": "顫抖地面",
-    "predictiontext": "你將會發現一個有很多吞噬者的區域。",
+    "predictiontext": "你將會發現一個有很多吞噬獸的區域。",
     "flavourtext": "地球於它們腳下震動，但它們不是怪物的獵物。"
   },
   "AreaContainsInvasionBoss": {
@@ -1096,7 +1116,7 @@
   },
   "TheUnbreathingQueen5": {
     "name": "無息女皇 V",
-    "predictiontext": "你將會在晨曦墓地地圖中擊敗無息女皇。",
+    "predictiontext": "你將會在地圖：晨曦墓地中擊敗無息女皇。",
     "flavourtext": "無息女皇在充滿墓地的夢境集結大軍。她知道你即將到來。"
   },
   "TheAmbitiousBandit1": {
@@ -1132,7 +1152,7 @@
   "DeadlyRivalry4": {
     "name": "死對頭 IV",
     "predictiontext": "你將會遭遇帶有祭壇效果的敵對流亡者。",
-    "flavourtext": "在黑暗祭壇的祈禱者再度被撕碎血肉之區，但黑暗仍舊充滿了他的靈魂。每次被擊敗都更加強他的決心。"
+    "flavourtext": "在黑暗祭壇的祈禱者再度被撕碎血肉之軀，但黑暗仍舊充滿了他的靈魂。每次被擊敗都更加強他的決心。"
   },
   "DeadlyRivalry5": {
     "name": "死對頭 V",
@@ -1181,7 +1201,182 @@
   },
   "ChestWithDivinationCards": {
     "name": "占卜師的收藏",
-    "predictiontext": "你將會在異界地圖中找到一個內含命運卡的寶箱。",
+    "predictiontext": "你將會在異界輿圖中找到一個內含命運卡的寶箱。",
     "flavourtext": "夢中的搜尋者找到被占卜師遺忘的。"
+  },
+  "IcetombFated": {
+    "name": "光明盡頭",
+    "predictiontext": "你將會持有冰息擊敗海洋之王賽根斯。",
+    "flavourtext": "帝王在他自己創造的土地上，腐爛於冰凍的墳墓中。"
+  },
+  "WondertrapFated": {
+    "name": "貪婪的愚蠢",
+    "predictiontext": "你將會持有迴光之跡擊敗寶庫守衛者。",
+    "flavourtext": "貪婪的陷阱放置於寶庫中，好奇將殺死一隻貓。"
+  },
+  "BriskwrapFated": {
+    "name": "最後的野人",
+    "predictiontext": "你將會持有荒途擊敗白刃宗師。",
+    "flavourtext": "大師的劍打碎了地面，他的屍體也隨之倒下。野人一族就此終結。"
+  },
+  "SundanceFated": {
+    "name": "太陽的懲罰",
+    "predictiontext": "你將會持有日耀擊敗日耀神諭諸神晨曦。",
+    "flavourtext": "黎明的死亡之舞來到的正午，惡毒之巔肆意燃燒。"
+  },
+  "WindscreamFated": {
+    "name": "禁忌尖嘯",
+    "predictiontext": "你將會持有惡風足跡擊敗玷汙者德瑞。",
+    "flavourtext": "死者還在安息的地方，玷汙者在永遠沉寂錢的尖叫滑過墳墓。"
+  },
+  "DusktoeFated": {
+    "name": "苦痛黃昏",
+    "predictiontext": "你將會持有迎暮擊敗審判者馬雷葛蘿。",
+    "flavourtext": "在巨獸的肚子裡，判官獵捕著垂死的微光。"
+  },
+  "MeginordsViseFated": {
+    "name": "高塔墜落",
+    "predictiontext": "你將會持有梅吉諾德的巨力腕甲擊敗巨古托爾。",
+    "flavourtext": "古代巨塔代表現在，下方有隻強力的手在破壞著。"
+  },
+  "DoedresTenureFated": {
+    "name": "惡巫",
+    "predictiontext": "你將會持有德瑞的精神手套擊敗嗜血者。",
+    "flavourtext": "沉默和黯黑庇護著成長的惡意，嗜血者與她的製造者碰面。"
+  },
+  "HeatshiverFated": {
+    "name": "冰火之視",
+    "predictiontext": "你將會持有寒焰擊敗桑特。",
+    "flavourtext": "河流與大海交會處，烈焰見識了凜冬的寒冷，激烈的戰鬥使扭曲的脊柱發抖。"
+  },
+  "TimeclaspFated": {
+    "name": "命定時光",
+    "predictiontext": "你將會持有時光之握擊敗異界遊蕩者。",
+    "flavourtext": "裂痕被撕開，時光的掛鉤被扭曲。"
+  },
+  "AtzirisMirrorFated": {
+    "name": "女王獻祭",
+    "predictiontext": "你將會持有阿茲里之鏡擊敗瓦爾女王阿茲里。",
+    "flavourtext": "古代女王把目光投向她的倒影，詛咒最終被打破了。"
+  },
+  "QuecholliFated": {
+    "name": "命定重擊",
+    "predictiontext": "你將會持有重擊之錘擊敗瓦爾之影。",
+    "flavourtext": "瓦爾的暗黑機械是他們最大的勝利，它的毀滅是另一個命運。"
+  },
+  "FencoilFated": {
+    "name": "塔中鳥",
+    "predictiontext": "你將會持有綠藤擊敗大將卡莉嘉。",
+    "flavourtext": "大將把她的目標困於閃耀的王位上，但她也深陷其中。"
+  },
+  "TheStormheartFated": {
+    "name": "風尖",
+    "predictiontext": "你將會持有風暴之眼擊敗高塔波波洛。",
+    "flavourtext": "寒冷的海風掠過兩塊尚未開封的寶石。"
+  },
+  "FoxshadeFated": {
+    "name": "暗覺",
+    "predictiontext": "你將會持有狐毛鎧擊敗暗影鬼蛛艾爾卡莉。",
+    "flavourtext": "幸運女神的領導，詐狐躲在陰暗中獵捕著毒蛛。"
+  },
+  "AsenathsMarkFated": {
+    "name": "絲克瑪之曲",
+    "predictiontext": "你將會持有安賽娜絲的迅敏之冠擊敗颶風女王卡洛翰。",
+    "flavourtext": "絲克瑪的呢喃與風對抗，沒留下任何痕跡。"
+  },
+  "HonourhomeFated": {
+    "name": "光輝信念",
+    "predictiontext": "你將會持有私慾的光輝擊敗食魂者。",
+    "flavourtext": "一個孤獨的靈魂以堅定的光榮逃離了食魂者。"
+  },
+  "MalachaisSimulaFated": {
+    "name": "惡魘覺醒",
+    "predictiontext": "你將會持有瑪拉凱的祭具擊敗食魂者。",
+    "flavourtext": "噬魂者吃完它的最後一餐，無魂者甦醒了。"
+  },
+  "SidhebreathFated": {
+    "name": "WIP",
+    "predictiontext": "你將會持有魔靈之符擊敗首席操靈者希西克。",
+    "flavourtext": "WIP"
+  },
+  "TheIgnomonFated": {
+    "name": "盲從",
+    "predictiontext": "你將會持有烈陽徽記擊敗純淨者巴佛。",
+    "flavourtext": "光明與黑暗兩端，碰撞，全都被留下，除了一個盲人。"
+  },
+  "TheMagnateFated1": {
+    "name": "北境的偉大意志",
+    "predictiontext": "你將會持有堅毅之環擊敗永恆之僕赫克特．提圖瑟。",
+    "flavourtext": "永恆的僕人沐浴在自己的血液中，而一個戰術大師就此誕生。"
+  },
+  "TheMagnateFated2": {
+    "name": "北境的偉大領導",
+    "predictiontext": "你將會持有堅毅之環擊敗礫石巨獸。",
+    "flavourtext": "巨石被壓在山頂上，讓這位偉大領袖的人們通過。"
+  },
+  "BloodboilFated": {
+    "name": "冷血憤怒",
+    "predictiontext": "你將會持有沸血擊敗凍靈。",
+    "flavourtext": "冬天把食人族的冷酷憤怒編織起來，直到他的血液沸騰。"
+  },
+  "HyrrisBiteFated": {
+    "name": "拜恥之死",
+    "predictiontext": "你將會持有西里的嗜血之矢擊敗拜恥女王。",
+    "flavourtext": "國王的拜恥女兒果斷地放在一邊休息。"
+  },
+  "DreadarcFated": {
+    "name": "燃燒之懼",
+    "predictiontext": "你將會持有恐懼之鐮擊敗天雷之使派蒂。",
+    "flavourtext": "天雷之使面臨著她的恐懼和懲罰；她的弧現在完成了。"
+  },
+  "GoredrillFated": {
+    "name": "緋紅色調",
+    "predictiontext": "你將會持有血鑿擊敗伊瑟斯。",
+    "flavourtext": "廢墟掩藏著一位擁有緋紅墨水拓印石頭的藝術家。"
+  },
+  "GeofrisBaptismFated": {
+    "name": "黑心信徒",
+    "predictiontext": "你將會持有吉爾菲的淨罪之錘擊敗暗黑祈禱者利坦諾斯。",
+    "flavourtext": "面對大主教綻放的奉獻，黯黑禱告者沉默了。"
+  },
+  "CameriasMaulFated": {
+    "name": "凜凍貪婪",
+    "predictiontext": "你將會持有卡美利亞之錘擊敗冬之碎片。",
+    "flavourtext": "貪婪把心變得像冬天一樣冷。"
+  },
+  "RedbeakFated": {
+    "name": "恐懼喙鳥",
+    "predictiontext": "你將會持有赤紅短刃擊敗冥喙。",
+    "flavourtext": "恐喙鳥的憤怒燃起並沸騰； 一種恐懼的感覺籠罩著緋紅的喙嘴。"
+  },
+  "TheDancingDervishFated": {
+    "name": "機械舞",
+    "predictiontext": "你將會持有狂舞德爾維希擊敗鑄鐵之魂。",
+    "flavourtext": "鑄鐵碎裂之魂，數個彈殼的碎片破裂舞動著。"
+  },
+  "EclipseSolarisFated": {
+    "name": "光盲",
+    "predictiontext": "你將會持有宇蝕擊敗天際朱力斯。",
+    "flavourtext": "光明從一處消逝，在另一個處發芽，盲目那些靠近的人。"
+  },
+  "IronHeartFated": {
+    "name": "硬戰",
+    "predictiontext": "你將會持有鐵石心腸擊敗暴君。",
+    "flavourtext": "熱血戰士在戰場遇到暴君。超越和愚弄；他利用自己的力量來最好地控制敵人。"
+  },
+  "ChoberChaberFated": {
+    "name": "信仰之掘",
+    "predictiontext": "你將會持有忠誠之錘擊敗挖掘者托爾曼。",
+    "flavourtext": "逝去的愛人回來了，但信仰將他從侍奉中釋放。"
+  },
+  "MatuaTupunaFated": {
+    "name": "侵略者的終點",
+    "predictiontext": "你將會持有遠祖之顱擊敗淨化之光。",
+    "flavourtext": "不知悔改之人踏入他人恐懼之地，很快就會跟死神見面。"
+  },
+  "GeofrisCrestFated": {
+    "name": "主教遺志",
+    "predictiontext": "你將會持有吉爾菲的榮光擊敗苦痛主教。",
+    "flavourtext": "雞冠放在主教得眉上，變成了皇冠。"
   }
 }
